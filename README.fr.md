@@ -40,9 +40,11 @@ C'est le registre officiel de templates de l'écosystème [LaTeX Forge](https://
 | ⌨️ [**CLI latex-forge**](https://github.com/thmsgo18/latex-forge) | Installer des templates et créer des projets depuis le terminal |
 | 🧩 [**Extension VS Code**](https://github.com/thmsgo18/latex-forge-vscode) | Parcourir cette galerie et installer des templates **sans aucun terminal** |
 
-## L'extension en action
+## LaTeX Forge en action
 
 https://github.com/user-attachments/assets/24b4b492-e271-4a96-a629-db1df27909cb
+
+[![Voir sur YouTube](https://img.shields.io/badge/YouTube-Voir_la_vid%C3%A9o-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=mXMGWlw9qoc)
 
 ## Utiliser un template
 

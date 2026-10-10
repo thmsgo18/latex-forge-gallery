@@ -44,6 +44,8 @@ This is the official template registry for the [LaTeX Forge](https://github.com/
 
 https://github.com/user-attachments/assets/24b4b492-e271-4a96-a629-db1df27909cb
 
+[![Watch on YouTube](https://img.shields.io/badge/YouTube-Watch_the_video-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=mXMGWlw9qoc)
+
 ## How to use a template
 
 **From the terminal**: install once, then create as many projects as you want:
