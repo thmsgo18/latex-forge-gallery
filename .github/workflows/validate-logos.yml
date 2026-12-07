@@ -1,0 +1,42 @@
+name: Validate logos
+
+# Checks the institution logo catalogue (logos/): folder layout, every
+# institution.toml, the logo files themselves (real PDF/PNG/JPEG, size
+# limit, nothing unreferenced), alias collisions, and that logos.json is the
+# exact output of scripts/build_logos_index.py.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "logos/**"
+      - "logos.json"
+      - "scripts/validate_logos.py"
+      - "scripts/build_logos_index.py"
+  pull_request:
+    branches: [main]
+    paths:
+      - "logos/**"
+      - "logos.json"
+      - "scripts/validate_logos.py"
+      - "scripts/build_logos_index.py"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Logo catalogue check
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Run validate_logos.py
+        run: python3 scripts/validate_logos.py

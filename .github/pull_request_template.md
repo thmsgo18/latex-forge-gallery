@@ -5,6 +5,7 @@
 ## Type of change
 
 - [ ] New template
+- [ ] New or updated institution logos
 - [ ] Fix a broken template
 - [ ] Gallery / tooling improvement
 - [ ] Documentation
@@ -43,6 +44,17 @@
 
 - [ ] `python3 scripts/validate.py` passes with no errors locally
 - [ ] CI is green: `validate` (structure, previews, gallery.json) and `Compile changed templates` (the template actually compiles to a PDF) both pass
+
+---
+
+## Institution logos checklist
+
+<!-- Complete this section only if you are adding or updating logos. -->
+
+- **Official logo page:** <!-- https://... -->
+- [ ] Files are the official ones, unmodified (SVG converted to PDF only)
+- [ ] `python3 scripts/validate_logos.py` passes
+- [ ] `logos.json` regenerated with `python3 scripts/build_logos_index.py` and committed
 
 ---
 

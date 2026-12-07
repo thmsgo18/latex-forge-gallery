@@ -1,0 +1,65 @@
+name: Logo request
+description: Ask for a university, school or UFR to be added to the logo catalogue
+title: "[Logo request] <institution name>"
+labels: ["logo request"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! latex-forge will then add these logos to your projects automatically.
+        Only official logos, downloaded from the institution's own website, can be added.
+
+  - type: input
+    id: institution
+    attributes:
+      label: Institution
+      description: Official name, with accents.
+      placeholder: Université Paris Cité
+    validations:
+      required: true
+
+  - type: input
+    id: city
+    attributes:
+      label: City and country
+      placeholder: Paris, France
+    validations:
+      required: true
+
+  - type: input
+    id: source
+    attributes:
+      label: Official logo page
+      description: The page of the institution's website where its logos can be downloaded (charte graphique, kit de communication, brand guidelines...).
+      placeholder: https://u-paris.fr/charte-graphique-et-outils/
+    validations:
+      required: true
+
+  - type: textarea
+    id: components
+    attributes:
+      label: Components (UFR, faculties, institutes, IUT...)
+      description: Optional. One per line, with a link to their logo if they have their own.
+      placeholder: |
+        UFR de Mathématiques et Informatique — https://...
+        IUT de Paris - Rives de Seine
+    validations:
+      required: false
+
+  - type: input
+    id: aliases
+    attributes:
+      label: Other names people use
+      description: Optional. Former names, numbers, acronyms, so that search finds it.
+      placeholder: Paris Descartes, Paris Diderot, Paris 5
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: The logo page above is on the institution's official website
+          required: true

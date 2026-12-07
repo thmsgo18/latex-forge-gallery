@@ -953,7 +953,7 @@
       "engine": "pdflatex",
       "preview_png": "https://raw.githubusercontent.com/thmsgo18/latex-forge-gallery/main/previews/report/lab-report.png",
       "preview_pdf": "https://raw.githubusercontent.com/thmsgo18/latex-forge-gallery/main/previews/report/lab-report.pdf",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "beamer-auriga",
@@ -1354,7 +1354,7 @@
       "engine": "lualatex",
       "preview_png": "https://raw.githubusercontent.com/thmsgo18/latex-forge-gallery/main/previews/report/project-report-en.png",
       "preview_pdf": "https://raw.githubusercontent.com/thmsgo18/latex-forge-gallery/main/previews/report/project-report-en.pdf",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "name": "project-report-fr",
@@ -1373,7 +1373,7 @@
       "engine": "lualatex",
       "preview_png": "https://raw.githubusercontent.com/thmsgo18/latex-forge-gallery/main/previews/report/project-report-fr.png",
       "preview_pdf": "https://raw.githubusercontent.com/thmsgo18/latex-forge-gallery/main/previews/report/project-report-fr.pdf",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "name": "research",
@@ -1391,7 +1391,7 @@
       "engine": "lualatex",
       "preview_png": "https://raw.githubusercontent.com/thmsgo18/latex-forge-gallery/main/previews/article/research.png",
       "preview_pdf": "https://raw.githubusercontent.com/thmsgo18/latex-forge-gallery/main/previews/article/research.pdf",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "name": "cv-en",

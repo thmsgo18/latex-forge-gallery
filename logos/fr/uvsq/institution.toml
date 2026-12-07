@@ -1,0 +1,264 @@
+# Université de Versailles Saint-Quentin-en-Yvelines — https://www.uvsq.fr
+# Official files:
+#   university  https://www.uvsq.fr/le-logo-institutionnel-de-luvsq
+#   components  https://www.uvsq.fr/les-logos-des-composantes
+# The RGB ("écran") PNG of each logo is used; the page also offers JPEG,
+# PDF and CMYK versions. Every component logo already includes the
+# "UVSQ · université Paris-Saclay" block.
+
+id         = "uvsq"
+name       = "Université de Versailles Saint-Quentin-en-Yvelines"
+short_name = "UVSQ"
+aliases    = [
+  "Université Versailles Saint-Quentin",
+  "Versailles Saint-Quentin",
+  "Université de Versailles",
+]
+type      = "university"
+country   = "fr"
+city      = "Versailles"
+region    = "Île-de-France"
+website   = "https://www.uvsq.fr"
+source    = "https://www.uvsq.fr/le-logo-institutionnel-de-luvsq"
+retrieved = "2026-12-07"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true
+
+[[logos]]
+file    = "logo-black.png"
+variant = "black"
+
+[[logos]]
+file    = "logo-white.png"
+variant = "white"
+
+[[components]]
+id      = "faculte-droit-science-politique"
+name    = "Faculté de droit et de science politique"
+type    = "faculty"
+aliases = ["DSP", "Faculté de droit", "Droit et science politique"]
+
+[[components.logos]]
+file    = "faculte-droit-science-politique/logo-color.png"
+variant = "color"
+default = true
+
+[[components.logos]]
+file    = "faculte-droit-science-politique/logo-black.png"
+variant = "black"
+
+[[components.logos]]
+file    = "faculte-droit-science-politique/logo-white.png"
+variant = "white"
+
+[[components]]
+id      = "ufr-simone-veil-sante"
+name    = "UFR Simone Veil – Santé"
+type    = "ufr"
+aliases = ["UFR Santé", "UFR Simone Veil", "Médecine"]
+
+[[components.logos]]
+file    = "ufr-simone-veil-sante/logo-color.png"
+variant = "color"
+default = true
+
+[[components.logos]]
+file    = "ufr-simone-veil-sante/logo-black.png"
+variant = "black"
+
+[[components.logos]]
+file    = "ufr-simone-veil-sante/logo-white.png"
+variant = "white"
+
+[[components]]
+id      = "ufr-des-sciences"
+name    = "UFR des sciences"
+type    = "ufr"
+aliases = ["UFR Sciences"]
+
+[[components.logos]]
+file    = "ufr-des-sciences/logo-color.png"
+variant = "color"
+default = true
+
+[[components.logos]]
+file    = "ufr-des-sciences/logo-black.png"
+variant = "black"
+
+[[components.logos]]
+file    = "ufr-des-sciences/logo-white.png"
+variant = "white"
+
+[[components]]
+id      = "ufr-des-sciences-sociales"
+name    = "UFR des sciences sociales"
+type    = "ufr"
+aliases = ["UFR Sciences sociales"]
+
+[[components.logos]]
+file    = "ufr-des-sciences-sociales/logo-color.png"
+variant = "color"
+default = true
+
+[[components.logos]]
+file    = "ufr-des-sciences-sociales/logo-black.png"
+variant = "black"
+
+[[components.logos]]
+file    = "ufr-des-sciences-sociales/logo-white.png"
+variant = "white"
+
+[[components]]
+id      = "ieci"
+name    = "Institut d'études culturelles et internationales"
+type    = "institute"
+aliases = ["IECI"]
+
+[[components.logos]]
+file    = "ieci/logo-color.png"
+variant = "color"
+default = true
+
+[[components.logos]]
+file    = "ieci/logo-black.png"
+variant = "black"
+
+[[components.logos]]
+file    = "ieci/logo-white.png"
+variant = "white"
+
+[[components]]
+id      = "ism-iae"
+name    = "Institut supérieur de management – IAE de Versailles Saint-Quentin-en-Yvelines"
+type    = "school"
+aliases = ["ISM-IAE", "ISM", "IAE de Versailles", "IAE Versailles"]
+
+[[components.logos]]
+file    = "ism-iae/logo-color.png"
+variant = "color"
+default = true
+
+[[components.logos]]
+file    = "ism-iae/logo-black.png"
+variant = "black"
+
+[[components.logos]]
+file    = "ism-iae/logo-white.png"
+variant = "white"
+
+[[components]]
+id      = "iut-mantes"
+name    = "IUT de Mantes-en-Yvelines"
+type    = "iut"
+aliases = ["IUT de Mantes", "IUT Mantes"]
+
+[[components.logos]]
+file    = "iut-mantes/logo-color.png"
+variant = "color"
+default = true
+
+[[components.logos]]
+file    = "iut-mantes/logo-black.png"
+variant = "black"
+
+[[components.logos]]
+file    = "iut-mantes/logo-white.png"
+variant = "white"
+
+[[components]]
+id      = "iut-velizy-rambouillet"
+name    = "IUT de Vélizy-Rambouillet"
+type    = "iut"
+aliases = ["IUT Vélizy-Rambouillet"]
+
+[[components.logos]]
+file    = "iut-velizy-rambouillet/logo-color.png"
+variant = "color"
+default = true
+
+[[components.logos]]
+file    = "iut-velizy-rambouillet/logo-black.png"
+variant = "black"
+
+[[components.logos]]
+file    = "iut-velizy-rambouillet/logo-white.png"
+variant = "white"
+
+[[components]]
+id      = "iut-velizy-rambouillet-campus-velizy"
+name    = "IUT de Vélizy-Rambouillet – campus de Vélizy-Villacoublay"
+type    = "iut"
+aliases = ["IUT de Vélizy", "IUT Vélizy", "IUT de Vélizy-Villacoublay"]
+
+[[components.logos]]
+file    = "iut-velizy-rambouillet-campus-velizy/logo-color.png"
+variant = "color"
+default = true
+
+[[components.logos]]
+file    = "iut-velizy-rambouillet-campus-velizy/logo-black.png"
+variant = "black"
+
+[[components.logos]]
+file    = "iut-velizy-rambouillet-campus-velizy/logo-white.png"
+variant = "white"
+
+[[components]]
+id      = "iut-velizy-rambouillet-campus-rambouillet"
+name    = "IUT de Vélizy-Rambouillet – campus de Rambouillet"
+type    = "iut"
+aliases = ["IUT de Rambouillet", "IUT Rambouillet"]
+
+[[components.logos]]
+file    = "iut-velizy-rambouillet-campus-rambouillet/logo-color.png"
+variant = "color"
+default = true
+
+[[components.logos]]
+file    = "iut-velizy-rambouillet-campus-rambouillet/logo-black.png"
+variant = "black"
+
+[[components.logos]]
+file    = "iut-velizy-rambouillet-campus-rambouillet/logo-white.png"
+variant = "white"
+
+[[components]]
+id      = "isty"
+name    = "Institut des sciences et techniques des Yvelines"
+type    = "school"
+aliases = ["ISTY", "École d'ingénieurs ISTY"]
+
+[[components.logos]]
+file    = "isty/logo-color.png"
+variant = "color"
+default = true
+
+[[components.logos]]
+file    = "isty/logo-black.png"
+variant = "black"
+
+[[components.logos]]
+file    = "isty/logo-white.png"
+variant = "white"
+
+[[components]]
+id      = "ovsq"
+name    = "Observatoire de Versailles Saint-Quentin-en-Yvelines"
+type    = "institute"
+aliases = ["OVSQ"]
+
+[[components.logos]]
+file    = "ovsq/logo-color.png"
+variant = "color"
+default = true
+
+[[components.logos]]
+file    = "ovsq/logo-black.png"
+variant = "black"
+
+[[components.logos]]
+file    = "ovsq/logo-white.png"
+variant = "white"

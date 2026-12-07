@@ -1,0 +1,38 @@
+# Université Paris-Saclay — https://www.universite-paris-saclay.fr
+# Official files: the "Vous êtes de l'Université Paris-Saclay" download on
+# https://www.universite-paris-saclay.fr/luniversite/media-et-communication/logos-de-luniversite-paris-saclay
+# That logo is for the university's own members (students, staff, labs).
+# Partners must use the "cartouche" version instead, which is not listed here.
+# The official RGB PNG is only 178 px wide, so the color logo is the
+# official CMYK JPEG (988 px), which every LaTeX engine and browser renders.
+
+id         = "universite-paris-saclay"
+name       = "Université Paris-Saclay"
+short_name = "Paris-Saclay"
+aliases    = [
+  "UPSaclay",
+  "Université Paris-Sud",
+  "Paris-Sud",
+  "Paris 11",
+  "Paris XI",
+]
+type      = "university"
+country   = "fr"
+city      = "Gif-sur-Yvette"
+region    = "Île-de-France"
+website   = "https://www.universite-paris-saclay.fr"
+source    = "https://www.universite-paris-saclay.fr/luniversite/media-et-communication/logos-de-luniversite-paris-saclay"
+retrieved = "2026-12-07"
+
+[[logos]]
+file    = "logo-color.jpg"
+variant = "color"
+default = true
+
+[[logos]]
+file    = "logo-black.jpg"
+variant = "black"
+
+[[logos]]
+file    = "logo-white.png"
+variant = "white"
