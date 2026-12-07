@@ -202,6 +202,17 @@ Keep templates up to date with `latex-forge template update`.
 | `upc-documentation-technique` | Technical documentation |
 | `upc-cahier-recette` | Acceptance test plan |
 
+## Institution logos
+
+The [`logos/`](logos/) folder is a catalogue of official university logos and of their components (UFR, faculties, IUT...), starting with the universities of Paris and Île-de-France. Pick yours once and every new latex-forge project gets its logos in `assets/logos/`, already wired into the title page:
+
+```bash
+latex-forge logo search "paris cite maths"
+latex-forge logo use universite-paris-cite/ufr-mathematiques-informatique
+```
+
+Your institution is missing? [Add it](CONTRIBUTING.md#adding-your-institutions-logos) (one folder and one small TOML file), or [ask for it](https://github.com/thmsgo18/latex-forge-gallery/issues/new?template=logo-request.yml).
+
 ## Compatibility
 
 Every template contains a `main.tex` at the root of its directory, a `frontmatter/metadata.tex` with standard placeholders (auto-filled by your [latex-forge profile](https://github.com/thmsgo18/latex-forge#your-profile)), and declares its engine in `latexforge.toml` (plus, once generated, the exact TeX Live packages it needs, so latex-forge can install them up front on a lightweight TinyTeX), making it fully compatible with `latex-forge create`.
@@ -214,7 +225,7 @@ The demo GIF is regenerated with [vhs](https://github.com/charmbracelet/vhs): `.
 
 ## Sources & licenses
 
-All templates come from publicly available repositories with permissive licenses; full credit goes to their original authors, listed in [SOURCES.md](SOURCES.md). The gallery structure, scripts, and tooling are [MIT](LICENSE); each template retains its original license (MIT, Apache 2.0, LPPL, CC BY/BY-SA/BY-NC-SA).
+All templates come from publicly available repositories with permissive licenses; full credit goes to their original authors, listed in [SOURCES.md](SOURCES.md). The gallery structure, scripts, and tooling are [MIT](LICENSE); each template retains its original license (MIT, Apache 2.0, LPPL, CC BY/BY-SA/BY-NC-SA). The institution logos are trademarks of their institutions, not MIT-licensed files: see [logos/NOTICE.md](logos/NOTICE.md).
 
 ## Related projects
 

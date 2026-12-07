@@ -14,6 +14,7 @@ Thank you for your interest in contributing! This guide explains how to add a ne
 - [gallery.json: registry entry](#galleryjson-registry-entry)
 - [Generating a preview](#generating-a-preview)
 - [Submitting a pull request](#submitting-a-pull-request)
+- [Adding your institution's logos](#adding-your-institutions-logos)
 
 ---
 
@@ -171,14 +172,14 @@ For French-language templates, use the French equivalents:
 | Field | Placeholder |
 |-------|-------------|
 | Author / Name | `NOM Prenom` |
-| Institution | `Universite Paris Cite` |
+| Institution | `Nom de l'universite` |
 | Degree / Programme | `Master Informatique` |
 
 **French report example:**
 
 ```latex
 \renewcommand{\docAuthor}{NOM Prenom}
-\renewcommand{\docUniversity}{Universite Paris Cite}
+\renewcommand{\docUniversity}{Nom de l'universite}
 \renewcommand{\docDegree}{Master Informatique}
 ```
 
@@ -368,6 +369,113 @@ The "one file per section" convention itself is enforced through review
 (it's a structural/style convention, not something a script can fully judge:
 some templates are legitimately single-file). But in practice a badly-split
 document usually fails to compile too, which `compile-pr.yml` will catch.
+
+---
+
+## Adding your institution's logos
+
+The `logos/` folder is a catalogue of university logos and of their
+components (UFR, faculties, institutes, IUT...). latex-forge users pick their
+institution once in their profile, and every new project gets its logos.
+Adding yours takes one folder and one small file.
+
+> Not comfortable with a pull request? [Open a logo request](https://github.com/thmsgo18/latex-forge-gallery/issues/new?template=logo-request.yml)
+> with the name of your institution and the link to its official logos: a
+> maintainer will add it.
+
+### 1. Get the official files
+
+Download the logos from your institution's **official** website: usually a
+page called *charte graphique*, *identité visuelle*, *kit de communication*,
+*press kit* or *brand guidelines*. Keep its URL: it goes in `source`.
+
+- Use the files as published: no recolouring, cropping or redrawing.
+- Formats: **PDF** (best: vector, sharp at any size), **PNG** or **JPG**.
+  LaTeX can't include SVG: convert it to PDF without changing it, e.g.
+  `rsvg-convert -f pdf -o logo-color.pdf logo.svg`.
+- At most 1 MiB per file. Lowercase extensions (`.png`, not `.PNG`).
+- One file per variant: `color` (normally the default), and if they exist
+  `black` (single colour, for black-and-white printing) and `white` (for
+  dark backgrounds).
+
+### 2. Create the folder
+
+```
+logos/<country>/<institution-id>/
+├── institution.toml
+├── logo-color.pdf
+├── logo-black.pdf
+└── <component-id>/          # only for components that have their own logo
+    └── logo-color.pdf
+```
+
+- `<country>`: two-letter ISO code in lowercase (`fr`, `be`, `ch`...).
+- `<institution-id>`: the official name in lowercase, without accents, words
+  joined by dashes: `universite-paris-cite`, `sorbonne-universite`.
+
+### 3. Describe it in `institution.toml`
+
+```toml
+id         = "universite-paris-cite"      # = folder name
+name       = "Université Paris Cité"      # official name, with accents
+short_name = "UPCité"                     # optional: official abbreviation
+aliases    = [                            # optional: other names people type
+  "Paris Descartes",                      # (former names, numbers, acronyms)
+  "Paris Diderot",
+]
+type      = "university"                  # university | school | institute | other
+country   = "fr"                          # = parent folder
+city      = "Paris"
+region    = "Île-de-France"               # optional
+website   = "https://u-paris.fr"
+source    = "https://u-paris.fr/charte-graphique-et-outils/"  # where the files come from
+retrieved = "2026-12-07"                  # optional: when you downloaded them
+
+[[logos]]
+file    = "logo-color.jpg"
+variant = "color"
+default = true                            # exactly one default
+
+[[logos]]
+file    = "logo-black.png"
+variant = "black"
+
+# One block per component. A component without logos of its own may be
+# listed anyway: users can still pick it, and get the university's logo.
+[[components]]
+id      = "ufr-mathematiques-informatique"
+name    = "UFR de Mathématiques et Informatique"
+type    = "ufr"            # ufr | faculty | institute | iut | school | department | laboratory | other
+aliases = ["UFR Maths-Info"]
+
+[[components.logos]]
+file    = "ufr-mathematiques-informatique/logo-color.png"
+variant = "color"
+default = true
+```
+
+Aliases are what make search work: add the names students actually type
+(`Paris 7`, `UPMC`, an acronym...). An alias can't belong to two
+institutions.
+
+### 4. Check, build the index, open the PR
+
+```bash
+python3 scripts/validate_logos.py      # every rule above, with clear messages
+python3 scripts/build_logos_index.py   # regenerates logos.json
+```
+
+Commit the folder **and** the regenerated `logos.json`, then open a pull
+request that links the official source page. `validate-logos.yml` runs the
+same checks on the PR. By contributing logos you confirm they are the
+official files; they stay trademarks of their institution (see
+[logos/NOTICE.md](logos/NOTICE.md)).
+
+To try your entry with the CLI before it is merged:
+
+```bash
+LATEX_FORGE_LOGOS_INDEX=$PWD/logos.json latex-forge logo search "<your institution>"
+```
 
 ---
 

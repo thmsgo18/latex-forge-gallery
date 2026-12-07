@@ -204,6 +204,17 @@ Suite de 8 templates pour les documents standard du Projet Informatique L3 à l'
 
 > **Personnalisation rapide :** modifier les commandes `\renewcommand` en haut de chaque `main.tex` (groupe, encadrant, auteurs, version, résumé).
 
+## Logos d'établissements
+
+Le dossier [`logos/`](logos/) est un catalogue de logos officiels d'universités et de leurs composantes (UFR, facultés, IUT…), en commençant par les universités de Paris et d'Île-de-France. Choisissez le vôtre une fois : chaque nouveau projet latex-forge reçoit ses logos dans `assets/logos/`, déjà placés sur la page de titre.
+
+```bash
+latex-forge logo search "paris cite maths"
+latex-forge logo use universite-paris-cite/ufr-mathematiques-informatique
+```
+
+Votre établissement manque ? [Ajoutez-le](CONTRIBUTING.md#adding-your-institutions-logos) (un dossier et un petit fichier TOML), ou [demandez-le](https://github.com/thmsgo18/latex-forge-gallery/issues/new?template=logo-request.yml).
+
 ## Compatibilité
 
 Chaque template contient un `main.tex` à la racine de son répertoire, un `frontmatter/metadata.tex` avec des placeholders standards (pré-remplis par votre [profil latex-forge](https://github.com/thmsgo18/latex-forge/blob/main/README.fr.md#votre-profil)), et déclare son moteur dans `latexforge.toml` (ainsi que, une fois générée, la liste exacte des paquets TeX Live dont il a besoin, pour que latex-forge les installe d'avance sur un TinyTeX léger), ce qui le rend entièrement compatible avec `latex-forge create`.
@@ -216,7 +227,7 @@ Le GIF de démo se régénère avec [vhs](https://github.com/charmbracelet/vhs) 
 
 ## Sources et licences
 
-Tous les templates sont issus de dépôts publics avec des licences permissives ; tout le crédit revient à leurs auteurs originaux, listés dans [SOURCES.md](SOURCES.md). La structure de la galerie, les scripts et les outils sont sous [licence MIT](LICENSE) ; chaque template conserve sa licence d'origine (MIT, Apache 2.0, LPPL, CC BY/BY-SA/BY-NC-SA).
+Tous les templates sont issus de dépôts publics avec des licences permissives ; tout le crédit revient à leurs auteurs originaux, listés dans [SOURCES.md](SOURCES.md). La structure de la galerie, les scripts et les outils sont sous [licence MIT](LICENSE) ; chaque template conserve sa licence d'origine (MIT, Apache 2.0, LPPL, CC BY/BY-SA/BY-NC-SA). Les logos d'établissements sont des marques de leurs établissements, pas des fichiers sous licence MIT : voir [logos/NOTICE.md](logos/NOTICE.md).
 
 ## Projets liés
 
