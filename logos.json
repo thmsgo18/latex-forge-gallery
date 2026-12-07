@@ -1,0 +1,484 @@
+{
+  "version": 1,
+  "institutions": [
+    {
+      "id": "universite-paris-cite",
+      "name": "Université Paris Cité",
+      "short_name": "UPCité",
+      "aliases": [
+        "UPC",
+        "Paris Cité",
+        "Université de Paris",
+        "Paris Descartes",
+        "Paris Diderot",
+        "Paris 5",
+        "Paris 7"
+      ],
+      "type": "university",
+      "country": "fr",
+      "city": "Paris",
+      "region": "Île-de-France",
+      "website": "https://u-paris.fr",
+      "source": "https://u-paris.fr/charte-graphique-et-outils/",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/universite-paris-cite/logo-color.jpg",
+          "sha256": "906aea424b8ab98b6990374caf1b721c781e9641c4ba6a2cc7a6ffc65b931beb"
+        },
+        {
+          "variant": "black",
+          "default": false,
+          "path": "logos/fr/universite-paris-cite/logo-black.png",
+          "sha256": "db07a99a68be29837782f30eff5d6ea1b0e5ba232086f7cea92dc375394dd2d2"
+        }
+      ],
+      "components": [
+        {
+          "id": "ufr-mathematiques-informatique",
+          "name": "UFR de Mathématiques et Informatique",
+          "type": "ufr",
+          "aliases": [
+            "UFR Maths-Info",
+            "UFR Mathématiques-Informatique",
+            "Math-Info"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/universite-paris-cite/ufr-mathematiques-informatique/logo-color.png",
+              "sha256": "1a6660e09b29cddfcdd92db5f978d7b956894fe9ff9ca0da0fa2d61496c25734"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "universite-paris-saclay",
+      "name": "Université Paris-Saclay",
+      "short_name": "Paris-Saclay",
+      "aliases": [
+        "UPSaclay",
+        "Université Paris-Sud",
+        "Paris-Sud",
+        "Paris 11",
+        "Paris XI"
+      ],
+      "type": "university",
+      "country": "fr",
+      "city": "Gif-sur-Yvette",
+      "region": "Île-de-France",
+      "website": "https://www.universite-paris-saclay.fr",
+      "source": "https://www.universite-paris-saclay.fr/luniversite/media-et-communication/logos-de-luniversite-paris-saclay",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/universite-paris-saclay/logo-color.jpg",
+          "sha256": "ba4d2a9c8dc939ec5783532781fa862d10583e5fdf541c52bcf707f714d3eb59"
+        },
+        {
+          "variant": "black",
+          "default": false,
+          "path": "logos/fr/universite-paris-saclay/logo-black.jpg",
+          "sha256": "614b83b9ca42f7b3300736951665522faed55710b7bf707199cea020dd8b7e83"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/universite-paris-saclay/logo-white.png",
+          "sha256": "113c12c5c5b93f6945b9ae6f0998a9b531cf131d0064cead9783dd716c5aa93c"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "uvsq",
+      "name": "Université de Versailles Saint-Quentin-en-Yvelines",
+      "short_name": "UVSQ",
+      "aliases": [
+        "Université Versailles Saint-Quentin",
+        "Versailles Saint-Quentin",
+        "Université de Versailles"
+      ],
+      "type": "university",
+      "country": "fr",
+      "city": "Versailles",
+      "region": "Île-de-France",
+      "website": "https://www.uvsq.fr",
+      "source": "https://www.uvsq.fr/le-logo-institutionnel-de-luvsq",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/uvsq/logo-color.png",
+          "sha256": "732f4f870354fe2198f9ecb67971edf8aae083bdf58ca6d6d4d2b2caee62c34b"
+        },
+        {
+          "variant": "black",
+          "default": false,
+          "path": "logos/fr/uvsq/logo-black.png",
+          "sha256": "1638b9b4006d3def27dcf668ec9dabb2910f0de809d962db16768713675e0f93"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/uvsq/logo-white.png",
+          "sha256": "0818bbc36bf6165d7ac80f089670edb43459abf9202a3912dc1ceec620b47cf9"
+        }
+      ],
+      "components": [
+        {
+          "id": "faculte-droit-science-politique",
+          "name": "Faculté de droit et de science politique",
+          "type": "faculty",
+          "aliases": [
+            "DSP",
+            "Faculté de droit",
+            "Droit et science politique"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/uvsq/faculte-droit-science-politique/logo-color.png",
+              "sha256": "44c977d02e7df4b65192b70b47dbe7f7660fbcc598f6717ec38a8adeb29df7d3"
+            },
+            {
+              "variant": "black",
+              "default": false,
+              "path": "logos/fr/uvsq/faculte-droit-science-politique/logo-black.png",
+              "sha256": "9521735e5d3e5bb397b2db66e16a562ed8db43165030c3276bb3faca55164d56"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/uvsq/faculte-droit-science-politique/logo-white.png",
+              "sha256": "c5068325ba8ec790c87e762c517b8053a3a289aa927ac2009da49ddc511ebdac"
+            }
+          ]
+        },
+        {
+          "id": "ufr-simone-veil-sante",
+          "name": "UFR Simone Veil – Santé",
+          "type": "ufr",
+          "aliases": [
+            "UFR Santé",
+            "UFR Simone Veil",
+            "Médecine"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/uvsq/ufr-simone-veil-sante/logo-color.png",
+              "sha256": "1522d7e4bd85355093b5bb7e0602824a2744ffd2550ed9624405238282f06c76"
+            },
+            {
+              "variant": "black",
+              "default": false,
+              "path": "logos/fr/uvsq/ufr-simone-veil-sante/logo-black.png",
+              "sha256": "a4862ff2b40beb2fd01604d3cf36ae8876c06d176167fbf8c74f13c5bbda8509"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/uvsq/ufr-simone-veil-sante/logo-white.png",
+              "sha256": "64bdca3a071b0daf7852568c8bab6f8aa373210afdd4514db41d50374f18e569"
+            }
+          ]
+        },
+        {
+          "id": "ufr-des-sciences",
+          "name": "UFR des sciences",
+          "type": "ufr",
+          "aliases": [
+            "UFR Sciences"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/uvsq/ufr-des-sciences/logo-color.png",
+              "sha256": "da101dff4589729de8f0585282ba78dfb610dd0f51d907d6f408b022d1bafc90"
+            },
+            {
+              "variant": "black",
+              "default": false,
+              "path": "logos/fr/uvsq/ufr-des-sciences/logo-black.png",
+              "sha256": "a0fe41acdaf2d689a1fc59c7413128610dc4df8531484cfe1f85f965fef37d48"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/uvsq/ufr-des-sciences/logo-white.png",
+              "sha256": "819e1a180e83520cebe44a687008ffb767ee887bc69dc701fe4a0f042fe63f79"
+            }
+          ]
+        },
+        {
+          "id": "ufr-des-sciences-sociales",
+          "name": "UFR des sciences sociales",
+          "type": "ufr",
+          "aliases": [
+            "UFR Sciences sociales"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/uvsq/ufr-des-sciences-sociales/logo-color.png",
+              "sha256": "ae41b296f0089df00f0905cd22fa963b0fe41415535a41c22afb9cc599ba0992"
+            },
+            {
+              "variant": "black",
+              "default": false,
+              "path": "logos/fr/uvsq/ufr-des-sciences-sociales/logo-black.png",
+              "sha256": "8d6ff93ebdbcc93df6b06b59ebb62217c775b15bb984083b77a1536cd993e88a"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/uvsq/ufr-des-sciences-sociales/logo-white.png",
+              "sha256": "45e0029e8f7d692bddb610d2579cad89600e3bce4a8b25750c5b040e169ae2b2"
+            }
+          ]
+        },
+        {
+          "id": "ieci",
+          "name": "Institut d'études culturelles et internationales",
+          "type": "institute",
+          "aliases": [
+            "IECI"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/uvsq/ieci/logo-color.png",
+              "sha256": "1adf4ba07ce6617f43d779a7499f97c5dcb8d830325c017a0d4a46986cabd065"
+            },
+            {
+              "variant": "black",
+              "default": false,
+              "path": "logos/fr/uvsq/ieci/logo-black.png",
+              "sha256": "b4b746b271af808ef75ded63f1c7a048dd44bff91a162cc2902ea4a07024bdef"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/uvsq/ieci/logo-white.png",
+              "sha256": "ae8907ec24495b477d1cff5e01a55ce0a2b16b5ea415b0adfb7dec3d7dd53861"
+            }
+          ]
+        },
+        {
+          "id": "ism-iae",
+          "name": "Institut supérieur de management – IAE de Versailles Saint-Quentin-en-Yvelines",
+          "type": "school",
+          "aliases": [
+            "ISM-IAE",
+            "ISM",
+            "IAE de Versailles",
+            "IAE Versailles"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/uvsq/ism-iae/logo-color.png",
+              "sha256": "a234b0760cd0700c06e7c1a00c9906b3e777598325343e2d485abe2abd6c3aae"
+            },
+            {
+              "variant": "black",
+              "default": false,
+              "path": "logos/fr/uvsq/ism-iae/logo-black.png",
+              "sha256": "d2ec432c3a7900821ae1460d6ec1edadae22f68f88f135559379de46785e6b3e"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/uvsq/ism-iae/logo-white.png",
+              "sha256": "4f9aa8717b03008704e9d62d5b666d92c5fd0f2987a33a39bd98264fa6828e6c"
+            }
+          ]
+        },
+        {
+          "id": "iut-mantes",
+          "name": "IUT de Mantes-en-Yvelines",
+          "type": "iut",
+          "aliases": [
+            "IUT de Mantes",
+            "IUT Mantes"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/uvsq/iut-mantes/logo-color.png",
+              "sha256": "98e0a5e24a3bd53a715b274cd819d678d27dee717e09d7f53c135b4ae339ddbb"
+            },
+            {
+              "variant": "black",
+              "default": false,
+              "path": "logos/fr/uvsq/iut-mantes/logo-black.png",
+              "sha256": "0c97b5faee67ffefda1ce55d06e7badaacef452b72d67735d8230522056cbf83"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/uvsq/iut-mantes/logo-white.png",
+              "sha256": "b8a484538e72c4c1aae2bcfa41e8b4f1c3a456f8342ab7b9c4613275976a4b1e"
+            }
+          ]
+        },
+        {
+          "id": "iut-velizy-rambouillet",
+          "name": "IUT de Vélizy-Rambouillet",
+          "type": "iut",
+          "aliases": [
+            "IUT Vélizy-Rambouillet"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/uvsq/iut-velizy-rambouillet/logo-color.png",
+              "sha256": "5e2077d0f175a9a6a8344cd56fcf68a962e3359026f25c67952376fc13fcccb0"
+            },
+            {
+              "variant": "black",
+              "default": false,
+              "path": "logos/fr/uvsq/iut-velizy-rambouillet/logo-black.png",
+              "sha256": "ef201d88f2d6719a08b4374d1583108482462c86c90281063141ccf0b452fc44"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/uvsq/iut-velizy-rambouillet/logo-white.png",
+              "sha256": "a26dbd5ee0b6d1cfc62c926482383482d5cd9f3eb346aadebb575ccca37778b7"
+            }
+          ]
+        },
+        {
+          "id": "iut-velizy-rambouillet-campus-velizy",
+          "name": "IUT de Vélizy-Rambouillet – campus de Vélizy-Villacoublay",
+          "type": "iut",
+          "aliases": [
+            "IUT de Vélizy",
+            "IUT Vélizy",
+            "IUT de Vélizy-Villacoublay"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/uvsq/iut-velizy-rambouillet-campus-velizy/logo-color.png",
+              "sha256": "b371b894024bb809452568a3473d4d20f24cd487193caba8dba7c564b001e9c5"
+            },
+            {
+              "variant": "black",
+              "default": false,
+              "path": "logos/fr/uvsq/iut-velizy-rambouillet-campus-velizy/logo-black.png",
+              "sha256": "66e29cce45cc16c3a942d94492296dacf75192e2feafdb4a46bee8a2d36055b0"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/uvsq/iut-velizy-rambouillet-campus-velizy/logo-white.png",
+              "sha256": "877aab2c24c1985344b6f2d5a465feb6410f2ab9fd76a4f3db6a8341ab3cc1b4"
+            }
+          ]
+        },
+        {
+          "id": "iut-velizy-rambouillet-campus-rambouillet",
+          "name": "IUT de Vélizy-Rambouillet – campus de Rambouillet",
+          "type": "iut",
+          "aliases": [
+            "IUT de Rambouillet",
+            "IUT Rambouillet"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/uvsq/iut-velizy-rambouillet-campus-rambouillet/logo-color.png",
+              "sha256": "39d4cf723f66714e8f7a8926e43431a140218a3af824f8cdb8e5cc274ecbfad5"
+            },
+            {
+              "variant": "black",
+              "default": false,
+              "path": "logos/fr/uvsq/iut-velizy-rambouillet-campus-rambouillet/logo-black.png",
+              "sha256": "49e14137d534996a1b94f517c10a055bf35b0f7cec3b22967e75ec61f7264834"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/uvsq/iut-velizy-rambouillet-campus-rambouillet/logo-white.png",
+              "sha256": "b6a861e7977ba92df37e2442c1e86fbe88b20d4fb6465d2949bdbda048558d8b"
+            }
+          ]
+        },
+        {
+          "id": "isty",
+          "name": "Institut des sciences et techniques des Yvelines",
+          "type": "school",
+          "aliases": [
+            "ISTY",
+            "École d'ingénieurs ISTY"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/uvsq/isty/logo-color.png",
+              "sha256": "77ffd6e727128051fbed964639b393dd5ee9b918bc3ecef95ae70c42d17ff204"
+            },
+            {
+              "variant": "black",
+              "default": false,
+              "path": "logos/fr/uvsq/isty/logo-black.png",
+              "sha256": "f6218ee6a99bfca9f76f8f97db29f7920fe3e8f8b9966f53317c996288e9234c"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/uvsq/isty/logo-white.png",
+              "sha256": "bcc8ab9f5c902eb525ef67360b2700888960c9568db5e0d6e3792e5d03ec0a25"
+            }
+          ]
+        },
+        {
+          "id": "ovsq",
+          "name": "Observatoire de Versailles Saint-Quentin-en-Yvelines",
+          "type": "institute",
+          "aliases": [
+            "OVSQ"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/uvsq/ovsq/logo-color.png",
+              "sha256": "99aa8027d272c6ecc5875abd7812390b55deafae07540a9ab50817913a5251ef"
+            },
+            {
+              "variant": "black",
+              "default": false,
+              "path": "logos/fr/uvsq/ovsq/logo-black.png",
+              "sha256": "93a4a9f5994f1be8f4caee63dc051b9ad362033bf58c2b971fdd917ed93c03ee"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/uvsq/ovsq/logo-white.png",
+              "sha256": "3b25c6853fd81c0fdaf2766cc7b2e1a7bc3dcad9c1de3084d59cb62826dc6e3f"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

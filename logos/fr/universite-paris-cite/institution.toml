@@ -1,0 +1,44 @@
+# Université Paris Cité — https://u-paris.fr
+# Official files: https://u-paris.fr/charte-graphique-et-outils/
+# The charter's official short form is "UPCité"; "UPC" and "Paris Cité"
+# are kept as aliases only so that searches typed that way still match.
+
+id         = "universite-paris-cite"
+name       = "Université Paris Cité"
+short_name = "UPCité"
+aliases    = [
+  "UPC",
+  "Paris Cité",
+  "Université de Paris",
+  "Paris Descartes",
+  "Paris Diderot",
+  "Paris 5",
+  "Paris 7",
+]
+type      = "university"
+country   = "fr"
+city      = "Paris"
+region    = "Île-de-France"
+website   = "https://u-paris.fr"
+source    = "https://u-paris.fr/charte-graphique-et-outils/"
+retrieved = "2026-12-07"
+
+[[logos]]
+file    = "logo-color.jpg"
+variant = "color"
+default = true
+
+[[logos]]
+file    = "logo-black.png"
+variant = "black"
+
+[[components]]
+id      = "ufr-mathematiques-informatique"
+name    = "UFR de Mathématiques et Informatique"
+type    = "ufr"
+aliases = ["UFR Maths-Info", "UFR Mathématiques-Informatique", "Math-Info"]
+
+[[components.logos]]
+file    = "ufr-mathematiques-informatique/logo-color.png"
+variant = "color"
+default = true
