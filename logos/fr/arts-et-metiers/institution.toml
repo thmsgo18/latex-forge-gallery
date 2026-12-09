@@ -1,0 +1,33 @@
+# Arts et Métiers — https://artsetmetiers.fr
+# Official files: https://artsetmetiers.fr/fr/logotype-et-charte-graphique-arts-et-metiers
+# RGB PNGs from the logo page; proportions and colours must not be altered.
+
+id         = "arts-et-metiers"
+name       = "Arts et Métiers"
+aliases    = [
+  "ENSAM",
+  "École nationale supérieure d'arts et métiers",
+  "Arts et Métiers Sciences et Technologies",
+  "Arts et Métiers ParisTech",
+  "Gadzarts",
+]
+type      = "school"
+country   = "fr"
+city      = "Paris"
+region    = "Île-de-France"
+website   = "https://artsetmetiers.fr"
+source    = "https://artsetmetiers.fr/fr/logotype-et-charte-graphique-arts-et-metiers"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true
+
+[[logos]]
+file    = "logo-black.png"
+variant = "black"
+
+[[logos]]
+file    = "logo-white.png"
+variant = "white"

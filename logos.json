@@ -39,6 +39,216 @@
       "components": []
     },
     {
+      "id": "arts-et-metiers",
+      "name": "Arts et Métiers",
+      "short_name": "",
+      "aliases": [
+        "ENSAM",
+        "École nationale supérieure d'arts et métiers",
+        "Arts et Métiers Sciences et Technologies",
+        "Arts et Métiers ParisTech",
+        "Gadzarts"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Paris",
+      "region": "Île-de-France",
+      "website": "https://artsetmetiers.fr",
+      "source": "https://artsetmetiers.fr/fr/logotype-et-charte-graphique-arts-et-metiers",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/arts-et-metiers/logo-color.png",
+          "sha256": "391db2f86b521e2c95f946b7c6968ecaedd9ed69bda15e0f6484684bfddf31b8"
+        },
+        {
+          "variant": "black",
+          "default": false,
+          "path": "logos/fr/arts-et-metiers/logo-black.png",
+          "sha256": "c7aa3df18466d755e4c489389984090e1e884e551ad7af7e580af4d7272df387"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/arts-et-metiers/logo-white.png",
+          "sha256": "0d6b09ca1523fc4586111b43003462905238b4efa980a97ff12fea7610104573"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "cnsmdp",
+      "name": "Conservatoire national supérieur de musique et de danse de Paris",
+      "short_name": "CNSMDP",
+      "aliases": [
+        "Conservatoire de Paris",
+        "CNSM",
+        "Conservatoire national supérieur de musique"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Paris",
+      "region": "Île-de-France",
+      "website": "https://www.conservatoiredeparis.fr",
+      "source": "https://www.conservatoiredeparis.fr/fr/phototheque/espace-presse",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/cnsmdp/logo-color.png",
+          "sha256": "dc03734ba738b4caaa5fc2a76997137b602383b6d9461367211cdd24cd7d186c"
+        },
+        {
+          "variant": "black",
+          "default": false,
+          "path": "logos/fr/cnsmdp/logo-black.png",
+          "sha256": "af738881c9a25caaa22da540532ced80605b7a3f7058c3846601d1ce1d3fea3b"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/cnsmdp/logo-white.png",
+          "sha256": "5400a2166cfe47fafcec299950f0ad7e93fcd7947cc773e85e25a69c52c8bc8b"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "cy-cergy-paris-universite",
+      "name": "CY Cergy Paris Université",
+      "short_name": "CY",
+      "aliases": [
+        "CYU",
+        "Université de Cergy-Pontoise",
+        "UCP",
+        "Cergy"
+      ],
+      "type": "university",
+      "country": "fr",
+      "city": "Cergy",
+      "region": "Île-de-France",
+      "website": "https://www.cyu.fr",
+      "source": "https://initiative.cyu.fr/presse-2",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/cy-cergy-paris-universite/logo-color.jpg",
+          "sha256": "5cee215eda2e78c8e626fb7804c4f6f8e92a1478630c24cb46a00ff6f9099c89"
+        }
+      ],
+      "components": [
+        {
+          "id": "cy-droit",
+          "name": "CY Faculté de droit",
+          "type": "faculty",
+          "aliases": [
+            "Faculté de droit",
+            "Droit"
+          ],
+          "logos": []
+        },
+        {
+          "id": "cy-fe2i",
+          "name": "CY Faculté des études internationales et interculturelles",
+          "type": "faculty",
+          "aliases": [
+            "FE2I",
+            "Langues"
+          ],
+          "logos": []
+        },
+        {
+          "id": "cy-lettres-et-sciences-humaines",
+          "name": "CY Lettres et sciences humaines",
+          "type": "faculty",
+          "aliases": [
+            "LSH",
+            "Lettres"
+          ],
+          "logos": []
+        },
+        {
+          "id": "cy-tech",
+          "name": "CY Tech",
+          "type": "school",
+          "aliases": [
+            "École d'ingénieurs",
+            "EISTI"
+          ],
+          "logos": []
+        },
+        {
+          "id": "cy-tech-institut-economie-gestion",
+          "name": "CY Tech Institut économie-gestion",
+          "type": "institute",
+          "aliases": [
+            "IEG",
+            "Économie",
+            "Gestion"
+          ],
+          "logos": []
+        },
+        {
+          "id": "cy-tech-institut-sciences-et-techniques",
+          "name": "CY Tech Institut sciences et techniques",
+          "type": "institute",
+          "aliases": [
+            "Sciences et techniques"
+          ],
+          "logos": []
+        },
+        {
+          "id": "iut-de-cergy-pontoise",
+          "name": "CY IUT de Cergy-Pontoise",
+          "type": "iut",
+          "aliases": [
+            "IUT de Cergy",
+            "IUT Cergy-Pontoise"
+          ],
+          "logos": []
+        },
+        {
+          "id": "cy-epss",
+          "name": "CY EPSS - École pratique de service social",
+          "type": "school",
+          "aliases": [
+            "EPSS"
+          ],
+          "logos": []
+        },
+        {
+          "id": "cy-ileps",
+          "name": "CY ILEPS",
+          "type": "school",
+          "aliases": [
+            "ILEPS"
+          ],
+          "logos": []
+        },
+        {
+          "id": "cy-insei",
+          "name": "CY INSEI",
+          "type": "school",
+          "aliases": [
+            "INSEI"
+          ],
+          "logos": []
+        },
+        {
+          "id": "inspe-de-l-academie-de-versailles",
+          "name": "INSPÉ de l'académie de Versailles",
+          "type": "school",
+          "aliases": [
+            "INSPÉ Versailles",
+            "INSPE"
+          ],
+          "logos": []
+        }
+      ]
+    },
+    {
       "id": "eavt",
       "name": "École d'architecture de la ville & des territoires Paris-Est",
       "short_name": "EAV&T",
@@ -60,6 +270,44 @@
           "default": true,
           "path": "logos/fr/eavt/logo-color.jpg",
           "sha256": "6c1cbb61e8a067c1710e68448dd24695fecc48541e790bbf87c3b0340cc5e12c"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "ecole-nationale-des-ponts-et-chaussees",
+      "name": "École nationale des ponts et chaussées",
+      "short_name": "École des Ponts",
+      "aliases": [
+        "ENPC",
+        "École des Ponts ParisTech",
+        "Ponts ParisTech",
+        "Ponts et chaussées"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Champs-sur-Marne",
+      "region": "Île-de-France",
+      "website": "https://ecoledesponts.fr",
+      "source": "https://ecoledesponts.fr/en/school/newsroom/graphic-guidelines",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/ecole-nationale-des-ponts-et-chaussees/logo-color.png",
+          "sha256": "bccfc4b2b753bd34a2ceead47eb03df6f099cad94fd9b20c7eb1ee85b97aabe8"
+        },
+        {
+          "variant": "black",
+          "default": false,
+          "path": "logos/fr/ecole-nationale-des-ponts-et-chaussees/logo-black.png",
+          "sha256": "5da0681e214bd108561ac4d2c519ef1a83e1dc83413685e645a92cbb4e2b4a82"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/ecole-nationale-des-ponts-et-chaussees/logo-white.png",
+          "sha256": "5e694f213414a025e54b9de5bf267f21844c635868af422b47b9e56605b37588"
         }
       ],
       "components": []
@@ -480,6 +728,31 @@
       "components": []
     },
     {
+      "id": "museum-national-d-histoire-naturelle",
+      "name": "Muséum national d'histoire naturelle",
+      "short_name": "MNHN",
+      "aliases": [
+        "Muséum",
+        "Jardin des plantes",
+        "Muséum d'histoire naturelle"
+      ],
+      "type": "institute",
+      "country": "fr",
+      "city": "Paris",
+      "region": "Île-de-France",
+      "website": "https://www.mnhn.fr",
+      "source": "https://design.mnhn.fr/fr/fondamentaux/logos",
+      "logos": [
+        {
+          "variant": "black",
+          "default": true,
+          "path": "logos/fr/museum-national-d-histoire-naturelle/logo-black.pdf",
+          "sha256": "7f3910ac3715a858f73ebf3abb30563ba20f2887e2f5631a18492572bf7ef11b"
+        }
+      ],
+      "components": []
+    },
+    {
       "id": "skema-business-school",
       "name": "SKEMA Business School",
       "short_name": "SKEMA",
@@ -498,6 +771,31 @@
           "default": true,
           "path": "logos/fr/skema-business-school/logo-color.jpg",
           "sha256": "f6cb514b44eb2d7da36c29096f98c655392cc79b44024b973771277780b21778"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "telecom-paris",
+      "name": "Télécom Paris",
+      "short_name": "",
+      "aliases": [
+        "Télécom ParisTech",
+        "ENST",
+        "Telecom Paris"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Palaiseau",
+      "region": "Île-de-France",
+      "website": "https://www.telecom-paris.fr",
+      "source": "https://www.telecom-paris.fr/fr/ecole/bref/logos",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/telecom-paris/logo-color.png",
+          "sha256": "e3d646de054abd2cc9c352e34bd4d07ca5eabf5db86d29b867aec929806c93a7"
         }
       ],
       "components": []

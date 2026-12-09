@@ -1,0 +1,33 @@
+# École nationale des ponts et chaussées — https://ecoledesponts.fr
+# Official files: https://ecoledesponts.fr/en/school/newsroom/graphic-guidelines
+# From the graphic guidelines page (July 2024); the logo includes the IP Paris block.
+
+id         = "ecole-nationale-des-ponts-et-chaussees"
+name       = "École nationale des ponts et chaussées"
+short_name = "École des Ponts"
+aliases    = [
+  "ENPC",
+  "École des Ponts ParisTech",
+  "Ponts ParisTech",
+  "Ponts et chaussées",
+]
+type      = "school"
+country   = "fr"
+city      = "Champs-sur-Marne"
+region    = "Île-de-France"
+website   = "https://ecoledesponts.fr"
+source    = "https://ecoledesponts.fr/en/school/newsroom/graphic-guidelines"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true
+
+[[logos]]
+file    = "logo-black.png"
+variant = "black"
+
+[[logos]]
+file    = "logo-white.png"
+variant = "white"

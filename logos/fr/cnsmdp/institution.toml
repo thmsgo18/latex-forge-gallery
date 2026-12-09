@@ -1,0 +1,32 @@
+# Conservatoire national supérieur de musique et de danse de Paris — https://www.conservatoiredeparis.fr
+# Official files: https://www.conservatoiredeparis.fr/fr/phototheque/espace-presse
+# From the press area's visual identity section, next to the logo usage standards.
+
+id         = "cnsmdp"
+name       = "Conservatoire national supérieur de musique et de danse de Paris"
+short_name = "CNSMDP"
+aliases    = [
+  "Conservatoire de Paris",
+  "CNSM",
+  "Conservatoire national supérieur de musique",
+]
+type      = "school"
+country   = "fr"
+city      = "Paris"
+region    = "Île-de-France"
+website   = "https://www.conservatoiredeparis.fr"
+source    = "https://www.conservatoiredeparis.fr/fr/phototheque/espace-presse"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true
+
+[[logos]]
+file    = "logo-black.png"
+variant = "black"
+
+[[logos]]
+file    = "logo-white.png"
+variant = "white"
