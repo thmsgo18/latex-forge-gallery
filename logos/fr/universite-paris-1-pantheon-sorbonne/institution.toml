@@ -1,0 +1,146 @@
+# Université Paris 1 Panthéon-Sorbonne — https://www.pantheonsorbonne.fr
+# Official files: https://www.pantheonsorbonne.fr/espace-presse
+# From the press page's media kit.
+
+id         = "universite-paris-1-pantheon-sorbonne"
+name       = "Université Paris 1 Panthéon-Sorbonne"
+short_name = "Paris 1"
+aliases    = [
+  "Panthéon-Sorbonne",
+  "Université Paris I",
+  "Paris I",
+]
+type      = "university"
+country   = "fr"
+city      = "Paris"
+region    = "Île-de-France"
+website   = "https://www.pantheonsorbonne.fr"
+source    = "https://www.pantheonsorbonne.fr/espace-presse"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true
+
+# Components: no public logo of their own, so the university's logo is used.
+
+[[components]]
+id      = "ecole-d-economie-de-la-sorbonne"
+name    = "École d'économie de la Sorbonne"
+type    = "school"
+aliases = ["EES", "Économie"]
+
+[[components]]
+id      = "ecole-d-histoire-de-l-art-et-d-archeologie-de-la-sorbonne"
+name    = "École d'histoire de l'art et d'archéologie de la Sorbonne"
+type    = "school"
+aliases = ["EHAAS", "Histoire de l'art"]
+
+[[components]]
+id      = "ecole-d-histoire-de-la-sorbonne"
+name    = "École d'histoire de la Sorbonne"
+type    = "school"
+aliases = ["EHS", "Histoire"]
+
+[[components]]
+id      = "ecole-de-droit-de-la-sorbonne"
+name    = "École de droit de la Sorbonne"
+type    = "school"
+aliases = ["EDS", "Droit"]
+
+[[components]]
+id      = "ecole-de-management-de-la-sorbonne"
+name    = "École de management de la Sorbonne"
+type    = "school"
+aliases = ["EMS", "Gestion"]
+
+[[components]]
+id      = "ecole-de-science-politique-de-la-sorbonne"
+name    = "École de science politique de la Sorbonne"
+type    = "school"
+aliases = ["ESPS", "Science politique"]
+
+[[components]]
+id      = "ecole-des-arts-de-la-sorbonne"
+name    = "École des arts de la Sorbonne"
+type    = "school"
+aliases = ["EAS", "Arts"]
+
+[[components]]
+id      = "ufr-de-geographie"
+name    = "UFR de géographie"
+type    = "ufr"
+aliases = ["UFR 08", "Géographie"]
+
+[[components]]
+id      = "ufr-de-mathematiques-et-informatique"
+name    = "UFR de mathématiques et informatique"
+type    = "ufr"
+aliases = ["UFR 27", "Mathématiques", "Informatique"]
+
+[[components]]
+id      = "ufr-de-philosophie"
+name    = "UFR de philosophie"
+type    = "ufr"
+aliases = ["UFR 10", "Philosophie"]
+
+[[components]]
+id      = "departement-de-sociologie"
+name    = "Département de sociologie"
+type    = "department"
+aliases = ["Sociologie"]
+
+[[components]]
+id      = "departement-des-langues"
+name    = "Département des langues"
+type    = "department"
+aliases = ["Langues"]
+
+[[components]]
+id      = "institut-d-administration-economique-et-sociale"
+name    = "Institut d'administration économique et sociale"
+type    = "institute"
+aliases = ["IAES", "AES"]
+
+[[components]]
+id      = "institut-d-etudes-du-developpement-de-la-sorbonne"
+name    = "Institut d'études du développement de la Sorbonne"
+type    = "institute"
+aliases = ["IEDES"]
+
+[[components]]
+id      = "institut-d-etudes-judiciaires-de-la-sorbonne"
+name    = "Institut d'études judiciaires de la Sorbonne"
+type    = "institute"
+aliases = ["IEJ"]
+
+[[components]]
+id      = "institut-de-demographie"
+name    = "Institut de démographie de l'université Paris 1"
+type    = "institute"
+aliases = ["IDUP"]
+
+[[components]]
+id      = "institut-de-recherche-et-d-etudes-superieures-du-tourisme"
+name    = "Institut de recherche et d'études supérieures du tourisme"
+type    = "institute"
+aliases = ["IREST"]
+
+[[components]]
+id      = "institut-des-assurances-de-paris"
+name    = "Institut des assurances de Paris"
+type    = "institute"
+aliases = ["IAP"]
+
+[[components]]
+id      = "institut-des-sciences-sociales-du-travail"
+name    = "Institut des sciences sociales du travail"
+type    = "institute"
+aliases = ["ISST"]
+
+[[components]]
+id      = "iae-paris-sorbonne-business-school"
+name    = "IAE Paris - Sorbonne Business School"
+type    = "school"
+aliases = ["IAE Paris", "IAE"]

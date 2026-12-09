@@ -1,0 +1,33 @@
+# Mines Paris - PSL — https://www.minesparis.psl.eu
+# Official files: https://www.minesparis.psl.eu/en/press/
+# From the press page (blue, black, white).
+
+id         = "mines-paris-psl"
+name       = "Mines Paris - PSL"
+short_name = "Mines Paris"
+aliases    = [
+  "Mines ParisTech",
+  "École des mines de Paris",
+  "ENSMP",
+  "Mines",
+]
+type      = "school"
+country   = "fr"
+city      = "Paris"
+region    = "Île-de-France"
+website   = "https://www.minesparis.psl.eu"
+source    = "https://www.minesparis.psl.eu/en/press/"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true
+
+[[logos]]
+file    = "logo-black.png"
+variant = "black"
+
+[[logos]]
+file    = "logo-white.png"
+variant = "white"

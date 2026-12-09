@@ -1,0 +1,25 @@
+# École nationale vétérinaire d'Alfort — https://www.vet-alfort.fr
+# Official files: https://www.vet-alfort.fr/actualites-de-l-ecole/l-enva-fait-evoluer-son-logo-et-son-identite-graphique
+# Logo introduced in July 2023; the transparent PNG is used.
+
+id         = "ecole-nationale-veterinaire-d-alfort"
+name       = "École nationale vétérinaire d'Alfort"
+short_name = "EnvA"
+aliases    = [
+  "ENVA",
+  "Alfort",
+  "Vet Alfort",
+  "École vétérinaire d'Alfort",
+]
+type      = "school"
+country   = "fr"
+city      = "Maisons-Alfort"
+region    = "Île-de-France"
+website   = "https://www.vet-alfort.fr"
+source    = "https://www.vet-alfort.fr/actualites-de-l-ecole/l-enva-fait-evoluer-son-logo-et-son-identite-graphique"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true

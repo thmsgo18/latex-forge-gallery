@@ -1,0 +1,19 @@
+# École des ingénieurs de la ville de Paris — https://www.eivp-paris.fr
+# Official files: https://www.eivp-paris.fr/presse-communication
+# Only an SVG is published: converted to PDF with rsvg-convert, unchanged.
+
+id         = "eivp"
+name       = "École des ingénieurs de la ville de Paris"
+short_name = "EIVP"
+type      = "school"
+country   = "fr"
+city      = "Champs-sur-Marne"
+region    = "Île-de-France"
+website   = "https://www.eivp-paris.fr"
+source    = "https://www.eivp-paris.fr/presse-communication"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.pdf"
+variant = "color"
+default = true

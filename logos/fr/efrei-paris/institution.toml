@@ -1,0 +1,32 @@
+# Efrei Paris — https://www.efrei.fr
+# Official files: https://www.efrei.fr/presse/
+# From the press page's logo library.
+
+id         = "efrei-paris"
+name       = "Efrei Paris"
+short_name = "Efrei"
+aliases    = [
+  "EFREI",
+  "Efrei Paris Panthéon-Assas",
+  "École d'ingénieurs généraliste du numérique",
+]
+type      = "school"
+country   = "fr"
+city      = "Villejuif"
+region    = "Île-de-France"
+website   = "https://www.efrei.fr"
+source    = "https://www.efrei.fr/presse/"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true
+
+[[logos]]
+file    = "logo-black.png"
+variant = "black"
+
+[[logos]]
+file    = "logo-white.png"
+variant = "white"

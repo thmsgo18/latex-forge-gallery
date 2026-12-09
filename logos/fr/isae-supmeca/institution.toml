@@ -1,0 +1,23 @@
+# ISAE-Supméca — https://www.isae-supmeca.fr
+# Official files: https://www.isae-supmeca.fr/charte/
+# The page also offers a PDF; the PNG is used so that previews can show it.
+
+id         = "isae-supmeca"
+name       = "ISAE-Supméca"
+aliases    = [
+  "Supméca",
+  "ISAE Supméca",
+  "Institut supérieur de mécanique de Paris",
+]
+type      = "school"
+country   = "fr"
+city      = "Saint-Ouen-sur-Seine"
+region    = "Île-de-France"
+website   = "https://www.isae-supmeca.fr"
+source    = "https://www.isae-supmeca.fr/charte/"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true
