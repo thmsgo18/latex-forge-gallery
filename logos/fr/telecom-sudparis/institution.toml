@@ -1,0 +1,23 @@
+# Télécom SudParis — https://www.telecom-sudparis.eu
+# Official files: https://www.telecom-sudparis.eu/ecole/charte-graphique-et-logotype/
+# Only an SVG is published: converted to PDF with rsvg-convert, unchanged.
+
+id         = "telecom-sudparis"
+name       = "Télécom SudParis"
+aliases    = [
+  "TSP",
+  "Telecom SudParis",
+  "Institut national des télécommunications",
+]
+type      = "school"
+country   = "fr"
+city      = "Palaiseau"
+region    = "Île-de-France"
+website   = "https://www.telecom-sudparis.eu"
+source    = "https://www.telecom-sudparis.eu/ecole/charte-graphique-et-logotype/"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.pdf"
+variant = "color"
+default = true

@@ -1,0 +1,25 @@
+# emlyon business school — https://em-lyon.com
+# Official files: https://em-lyon.com/en/press-room
+# Paris campus of the school; it has no logo of its own, so this is the school's logo.
+
+id         = "emlyon-business-school"
+name       = "emlyon business school"
+short_name = "emlyon"
+aliases    = [
+  "EM Lyon",
+  "EM Lyon Business School",
+  "emlyon Paris",
+  "Campus Paris",
+]
+type      = "school"
+country   = "fr"
+city      = "Paris"
+region    = "Île-de-France"
+website   = "https://em-lyon.com"
+source    = "https://em-lyon.com/en/press-room"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true

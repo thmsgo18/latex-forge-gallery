@@ -1,0 +1,27 @@
+# ESITC Paris — https://www.esitc-paris.fr
+# Official files: https://www.esitc-paris.fr/fr/elements-graphiques
+# From the 'Éléments graphiques' page.
+
+id         = "esitc-paris"
+name       = "ESITC Paris"
+short_name = "ESITC"
+aliases    = [
+  "École supérieure d'ingénieurs des travaux de la construction de Paris",
+  "ESITC Arcueil",
+]
+type      = "school"
+country   = "fr"
+city      = "Arcueil"
+region    = "Île-de-France"
+website   = "https://www.esitc-paris.fr"
+source    = "https://www.esitc-paris.fr/fr/elements-graphiques"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true
+
+[[logos]]
+file    = "logo-black.png"
+variant = "black"

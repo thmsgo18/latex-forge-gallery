@@ -2,6 +2,637 @@
   "version": 1,
   "institutions": [
     {
+      "id": "eavt",
+      "name": "École d'architecture de la ville & des territoires Paris-Est",
+      "short_name": "EAV&T",
+      "aliases": [
+        "EAVT",
+        "ENSA Paris-Est",
+        "École d'architecture de Marne-la-Vallée",
+        "ENSA Marne-la-Vallée"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Champs-sur-Marne",
+      "region": "Île-de-France",
+      "website": "https://www.paris-est.archi.fr",
+      "source": "https://www.paris-est.archi.fr/pratique/telechargements",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/eavt/logo-color.jpg",
+          "sha256": "6c1cbb61e8a067c1710e68448dd24695fecc48541e790bbf87c3b0340cc5e12c"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "ecole-nationale-veterinaire-d-alfort",
+      "name": "École nationale vétérinaire d'Alfort",
+      "short_name": "EnvA",
+      "aliases": [
+        "ENVA",
+        "Alfort",
+        "Vet Alfort",
+        "École vétérinaire d'Alfort"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Maisons-Alfort",
+      "region": "Île-de-France",
+      "website": "https://www.vet-alfort.fr",
+      "source": "https://www.vet-alfort.fr/actualites-de-l-ecole/l-enva-fait-evoluer-son-logo-et-son-identite-graphique",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/ecole-nationale-veterinaire-d-alfort/logo-color.png",
+          "sha256": "0dfcbe9ee78fa4729af8c3009e7942cdd5493b77ff9a3f491b798b5ac8929270"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "efrei-paris",
+      "name": "Efrei Paris",
+      "short_name": "Efrei",
+      "aliases": [
+        "EFREI",
+        "Efrei Paris Panthéon-Assas",
+        "École d'ingénieurs généraliste du numérique"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Villejuif",
+      "region": "Île-de-France",
+      "website": "https://www.efrei.fr",
+      "source": "https://www.efrei.fr/presse/",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/efrei-paris/logo-color.png",
+          "sha256": "83a0a1d1a5cb9c3595beec2b6b39e91c569d27101027221d0eb237cd55343e4c"
+        },
+        {
+          "variant": "black",
+          "default": false,
+          "path": "logos/fr/efrei-paris/logo-black.png",
+          "sha256": "66215a95f9e5b1f7c5d12a7a3b1f88ffe4624556de41c4621698294ac1e53064"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/efrei-paris/logo-white.png",
+          "sha256": "06a7c79a3b641c09261f815b50f9b694e8aacc4b7a8daeda0e3509dc26fbb35a"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "eivp",
+      "name": "École des ingénieurs de la ville de Paris",
+      "short_name": "EIVP",
+      "aliases": [],
+      "type": "school",
+      "country": "fr",
+      "city": "Champs-sur-Marne",
+      "region": "Île-de-France",
+      "website": "https://www.eivp-paris.fr",
+      "source": "https://www.eivp-paris.fr/presse-communication",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/eivp/logo-color.pdf",
+          "sha256": "25bf037db58c12f7f85969fa8ffad7a1d4c401f3f8c962e3616052c09b0ccab2"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "emlyon-business-school",
+      "name": "emlyon business school",
+      "short_name": "emlyon",
+      "aliases": [
+        "EM Lyon",
+        "EM Lyon Business School",
+        "emlyon Paris",
+        "Campus Paris"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Paris",
+      "region": "Île-de-France",
+      "website": "https://em-lyon.com",
+      "source": "https://em-lyon.com/en/press-room",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/emlyon-business-school/logo-color.png",
+          "sha256": "1a34ff5d8751a6925c965b5aae6a8db387fcf72c3667f62f254f34326caef034"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "ephe",
+      "name": "École pratique des hautes études",
+      "short_name": "EPHE",
+      "aliases": [
+        "EPHE-PSL",
+        "École pratique des hautes études - PSL"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Paris",
+      "region": "Île-de-France",
+      "website": "https://www.ephe.psl.eu",
+      "source": "https://www.ephe.psl.eu/espace-documentation",
+      "logos": [
+        {
+          "variant": "black",
+          "default": true,
+          "path": "logos/fr/ephe/logo-black.png",
+          "sha256": "0a19ba381cbc5721765af85be0561e2b3306475d2166f4a09ad2d3c5bec97e8e"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/ephe/logo-white.png",
+          "sha256": "2c93eeb48922ffc66c6e8fce44388ff43ef1739425ddf4a10966e326eb0ae694"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "esiee-paris",
+      "name": "ESIEE Paris",
+      "short_name": "ESIEE",
+      "aliases": [
+        "ESIEE-Paris",
+        "École supérieure d'ingénieurs en électrotechnique et électronique"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Noisy-le-Grand",
+      "region": "Île-de-France",
+      "website": "https://www.esiee.fr",
+      "source": "https://www.esiee.fr/presse",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/esiee-paris/logo-color.jpg",
+          "sha256": "f86397074e0074e80657edb80d3183a6af8511fa9a10afeb91c5f7e4c6581c7c"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/esiee-paris/logo-white.png",
+          "sha256": "62be7152bef0e84b85bf5e18dd38b202e2856893daf96fc78346cd1c06147219"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "esitc-paris",
+      "name": "ESITC Paris",
+      "short_name": "ESITC",
+      "aliases": [
+        "École supérieure d'ingénieurs des travaux de la construction de Paris",
+        "ESITC Arcueil"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Arcueil",
+      "region": "Île-de-France",
+      "website": "https://www.esitc-paris.fr",
+      "source": "https://www.esitc-paris.fr/fr/elements-graphiques",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/esitc-paris/logo-color.png",
+          "sha256": "84ad2238f3b0f1050aa51fca10a80d2e6aa14161633deddad4adec3da87aeb82"
+        },
+        {
+          "variant": "black",
+          "default": false,
+          "path": "logos/fr/esitc-paris/logo-black.png",
+          "sha256": "31f53a58c71c999b3d277d3a01f8259a505d2e2ef94b95c157c81be4284dbff3"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "isae-supmeca",
+      "name": "ISAE-Supméca",
+      "short_name": "",
+      "aliases": [
+        "Supméca",
+        "ISAE Supméca",
+        "Institut supérieur de mécanique de Paris"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Saint-Ouen-sur-Seine",
+      "region": "Île-de-France",
+      "website": "https://www.isae-supmeca.fr",
+      "source": "https://www.isae-supmeca.fr/charte/",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/isae-supmeca/logo-color.png",
+          "sha256": "2b3d2363e36ff871d33757a269e66bdcaf35ccb48e4eb587c7b334c865ce36b3"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "mines-paris-psl",
+      "name": "Mines Paris - PSL",
+      "short_name": "Mines Paris",
+      "aliases": [
+        "Mines ParisTech",
+        "École des mines de Paris",
+        "ENSMP",
+        "Mines"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Paris",
+      "region": "Île-de-France",
+      "website": "https://www.minesparis.psl.eu",
+      "source": "https://www.minesparis.psl.eu/en/press/",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/mines-paris-psl/logo-color.png",
+          "sha256": "dd95f5c0ace7fb18adb05344ba872d845cc7ecfe3a0673f8f1b377114b812f58"
+        },
+        {
+          "variant": "black",
+          "default": false,
+          "path": "logos/fr/mines-paris-psl/logo-black.png",
+          "sha256": "cd3e775752c7371ba626d3090379b449dd834d9b0b0d86a91daf22fe95c3f7ad"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/mines-paris-psl/logo-white.png",
+          "sha256": "2a0bc2296447afe36e99110118de37248587d8d7a98a3ee68862067156ddc815"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "telecom-sudparis",
+      "name": "Télécom SudParis",
+      "short_name": "",
+      "aliases": [
+        "TSP",
+        "Telecom SudParis",
+        "Institut national des télécommunications"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Palaiseau",
+      "region": "Île-de-France",
+      "website": "https://www.telecom-sudparis.eu",
+      "source": "https://www.telecom-sudparis.eu/ecole/charte-graphique-et-logotype/",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/telecom-sudparis/logo-color.pdf",
+          "sha256": "0babe53a7b76603c2996ca4f0ca4b742d406be323bed2dc384ae9020240d886a"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "universite-d-evry-paris-saclay",
+      "name": "Université d'Évry Paris-Saclay",
+      "short_name": "Université d'Évry",
+      "aliases": [
+        "UEVE",
+        "Évry Paris-Saclay",
+        "Université d'Évry-Val-d'Essonne",
+        "Évry"
+      ],
+      "type": "university",
+      "country": "fr",
+      "city": "Évry-Courcouronnes",
+      "region": "Île-de-France",
+      "website": "https://www.univ-evry.fr",
+      "source": "https://www.univ-evry.fr/universite/luniversite-evry-paris-saclay/identite-visuelle.html",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/universite-d-evry-paris-saclay/logo-color.png",
+          "sha256": "7ecb48b722935fd5015d5fa7bb4d28fb9c5b0f53e149848d90a4f98546a9c31b"
+        },
+        {
+          "variant": "black",
+          "default": false,
+          "path": "logos/fr/universite-d-evry-paris-saclay/logo-black.png",
+          "sha256": "7ca44dffedd4aef7abf0bd10486cea819953029afc104ed9a75402421a896bb2"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/universite-d-evry-paris-saclay/logo-white.png",
+          "sha256": "dbf5015d21886df93d22dbebe627bbb4ddf5f9b37c3db8ddda5781da38bf6704"
+        }
+      ],
+      "components": [
+        {
+          "id": "ufr-droit-et-science-politique",
+          "name": "UFR Droit et science politique",
+          "type": "ufr",
+          "aliases": [
+            "UFR DSP",
+            "Droit"
+          ],
+          "logos": []
+        },
+        {
+          "id": "ufr-langues-arts-et-musique",
+          "name": "UFR Langues, arts et musique",
+          "type": "ufr",
+          "aliases": [
+            "UFR LAM"
+          ],
+          "logos": []
+        },
+        {
+          "id": "ufr-sciences-et-technologies",
+          "name": "UFR Sciences et technologies",
+          "type": "ufr",
+          "aliases": [
+            "UFR ST",
+            "Sciences"
+          ],
+          "logos": []
+        },
+        {
+          "id": "ufr-sciences-de-l-homme-et-de-la-societe",
+          "name": "UFR Sciences de l'homme et de la société",
+          "type": "ufr",
+          "aliases": [
+            "UFR SHS"
+          ],
+          "logos": []
+        },
+        {
+          "id": "iut-d-evry",
+          "name": "IUT d'Évry Val d'Essonne",
+          "type": "iut",
+          "aliases": [
+            "IUT d'Évry",
+            "IUT Évry",
+            "IUT de Brétigny"
+          ],
+          "logos": []
+        },
+        {
+          "id": "iae-evry-paris-saclay",
+          "name": "IAE Évry Paris-Saclay",
+          "type": "institute",
+          "aliases": [
+            "IAE Évry",
+            "IAE"
+          ],
+          "logos": []
+        }
+      ]
+    },
+    {
+      "id": "universite-paris-1-pantheon-sorbonne",
+      "name": "Université Paris 1 Panthéon-Sorbonne",
+      "short_name": "Paris 1",
+      "aliases": [
+        "Panthéon-Sorbonne",
+        "Université Paris I",
+        "Paris I"
+      ],
+      "type": "university",
+      "country": "fr",
+      "city": "Paris",
+      "region": "Île-de-France",
+      "website": "https://www.pantheonsorbonne.fr",
+      "source": "https://www.pantheonsorbonne.fr/espace-presse",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/universite-paris-1-pantheon-sorbonne/logo-color.png",
+          "sha256": "72621f12acc98200f9d4a0d48663c6335d98f93babd31131acf17d9659338fa1"
+        }
+      ],
+      "components": [
+        {
+          "id": "ecole-d-economie-de-la-sorbonne",
+          "name": "École d'économie de la Sorbonne",
+          "type": "school",
+          "aliases": [
+            "EES",
+            "Économie"
+          ],
+          "logos": []
+        },
+        {
+          "id": "ecole-d-histoire-de-l-art-et-d-archeologie-de-la-sorbonne",
+          "name": "École d'histoire de l'art et d'archéologie de la Sorbonne",
+          "type": "school",
+          "aliases": [
+            "EHAAS",
+            "Histoire de l'art"
+          ],
+          "logos": []
+        },
+        {
+          "id": "ecole-d-histoire-de-la-sorbonne",
+          "name": "École d'histoire de la Sorbonne",
+          "type": "school",
+          "aliases": [
+            "EHS",
+            "Histoire"
+          ],
+          "logos": []
+        },
+        {
+          "id": "ecole-de-droit-de-la-sorbonne",
+          "name": "École de droit de la Sorbonne",
+          "type": "school",
+          "aliases": [
+            "EDS",
+            "Droit"
+          ],
+          "logos": []
+        },
+        {
+          "id": "ecole-de-management-de-la-sorbonne",
+          "name": "École de management de la Sorbonne",
+          "type": "school",
+          "aliases": [
+            "EMS",
+            "Gestion"
+          ],
+          "logos": []
+        },
+        {
+          "id": "ecole-de-science-politique-de-la-sorbonne",
+          "name": "École de science politique de la Sorbonne",
+          "type": "school",
+          "aliases": [
+            "ESPS",
+            "Science politique"
+          ],
+          "logos": []
+        },
+        {
+          "id": "ecole-des-arts-de-la-sorbonne",
+          "name": "École des arts de la Sorbonne",
+          "type": "school",
+          "aliases": [
+            "EAS",
+            "Arts"
+          ],
+          "logos": []
+        },
+        {
+          "id": "ufr-de-geographie",
+          "name": "UFR de géographie",
+          "type": "ufr",
+          "aliases": [
+            "UFR 08",
+            "Géographie"
+          ],
+          "logos": []
+        },
+        {
+          "id": "ufr-de-mathematiques-et-informatique",
+          "name": "UFR de mathématiques et informatique",
+          "type": "ufr",
+          "aliases": [
+            "UFR 27",
+            "Mathématiques",
+            "Informatique"
+          ],
+          "logos": []
+        },
+        {
+          "id": "ufr-de-philosophie",
+          "name": "UFR de philosophie",
+          "type": "ufr",
+          "aliases": [
+            "UFR 10",
+            "Philosophie"
+          ],
+          "logos": []
+        },
+        {
+          "id": "departement-de-sociologie",
+          "name": "Département de sociologie",
+          "type": "department",
+          "aliases": [
+            "Sociologie"
+          ],
+          "logos": []
+        },
+        {
+          "id": "departement-des-langues",
+          "name": "Département des langues",
+          "type": "department",
+          "aliases": [
+            "Langues"
+          ],
+          "logos": []
+        },
+        {
+          "id": "institut-d-administration-economique-et-sociale",
+          "name": "Institut d'administration économique et sociale",
+          "type": "institute",
+          "aliases": [
+            "IAES",
+            "AES"
+          ],
+          "logos": []
+        },
+        {
+          "id": "institut-d-etudes-du-developpement-de-la-sorbonne",
+          "name": "Institut d'études du développement de la Sorbonne",
+          "type": "institute",
+          "aliases": [
+            "IEDES"
+          ],
+          "logos": []
+        },
+        {
+          "id": "institut-d-etudes-judiciaires-de-la-sorbonne",
+          "name": "Institut d'études judiciaires de la Sorbonne",
+          "type": "institute",
+          "aliases": [
+            "IEJ"
+          ],
+          "logos": []
+        },
+        {
+          "id": "institut-de-demographie",
+          "name": "Institut de démographie de l'université Paris 1",
+          "type": "institute",
+          "aliases": [
+            "IDUP"
+          ],
+          "logos": []
+        },
+        {
+          "id": "institut-de-recherche-et-d-etudes-superieures-du-tourisme",
+          "name": "Institut de recherche et d'études supérieures du tourisme",
+          "type": "institute",
+          "aliases": [
+            "IREST"
+          ],
+          "logos": []
+        },
+        {
+          "id": "institut-des-assurances-de-paris",
+          "name": "Institut des assurances de Paris",
+          "type": "institute",
+          "aliases": [
+            "IAP"
+          ],
+          "logos": []
+        },
+        {
+          "id": "institut-des-sciences-sociales-du-travail",
+          "name": "Institut des sciences sociales du travail",
+          "type": "institute",
+          "aliases": [
+            "ISST"
+          ],
+          "logos": []
+        },
+        {
+          "id": "iae-paris-sorbonne-business-school",
+          "name": "IAE Paris - Sorbonne Business School",
+          "type": "school",
+          "aliases": [
+            "IAE Paris",
+            "IAE"
+          ],
+          "logos": []
+        }
+      ]
+    },
+    {
       "id": "universite-paris-cite",
       "name": "Université Paris Cité",
       "short_name": "UPCité",
@@ -93,6 +724,93 @@
         }
       ],
       "components": []
+    },
+    {
+      "id": "universite-sorbonne-nouvelle",
+      "name": "Université Sorbonne Nouvelle",
+      "short_name": "Sorbonne Nouvelle",
+      "aliases": [
+        "Paris 3",
+        "Paris III",
+        "Sorbonne Nouvelle - Paris 3"
+      ],
+      "type": "university",
+      "country": "fr",
+      "city": "Paris",
+      "region": "Île-de-France",
+      "website": "https://www.sorbonne-nouvelle.fr",
+      "source": "https://www.sorbonne-nouvelle.fr/espace-presse-24590.kjsp",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/universite-sorbonne-nouvelle/logo-color.png",
+          "sha256": "d2565596f004250dda494f6e7546c1ddc3b1e7873b69d91ebb5c77f0adfba0db"
+        },
+        {
+          "variant": "black",
+          "default": false,
+          "path": "logos/fr/universite-sorbonne-nouvelle/logo-black.png",
+          "sha256": "944acc8a2d0e3ac224c7ba5b46b6ce56d3868496463cfd955d55022f26f981bc"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/universite-sorbonne-nouvelle/logo-white.png",
+          "sha256": "daa28d01747d6a00406b1d7c650755a7548355474c1fb8c2699b5860a0326f21"
+        }
+      ],
+      "components": [
+        {
+          "id": "ufr-arts-et-medias",
+          "name": "UFR Arts et médias",
+          "type": "ufr",
+          "aliases": [
+            "Arts et médias",
+            "Cinéma",
+            "Théâtre"
+          ],
+          "logos": []
+        },
+        {
+          "id": "ufr-litterature-linguistique-didactique",
+          "name": "UFR Littérature, linguistique, didactique",
+          "type": "ufr",
+          "aliases": [
+            "LLD",
+            "UFR LLD"
+          ],
+          "logos": []
+        },
+        {
+          "id": "ufr-langues-litteratures-cultures-et-societes-etrangeres",
+          "name": "UFR Langues, littératures, cultures et sociétés étrangères",
+          "type": "ufr",
+          "aliases": [
+            "LLCSE",
+            "UFR LLCSE"
+          ],
+          "logos": []
+        },
+        {
+          "id": "ecole-superieure-d-interpretes-et-de-traducteurs",
+          "name": "École supérieure d'interprètes et de traducteurs",
+          "type": "school",
+          "aliases": [
+            "ESIT"
+          ],
+          "logos": []
+        },
+        {
+          "id": "institut-des-hautes-etudes-de-l-amerique-latine",
+          "name": "Institut des hautes études de l'Amérique latine",
+          "type": "institute",
+          "aliases": [
+            "IHEAL"
+          ],
+          "logos": []
+        }
+      ]
     },
     {
       "id": "uvsq",

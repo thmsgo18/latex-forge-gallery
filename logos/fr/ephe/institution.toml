@@ -1,0 +1,27 @@
+# École pratique des hautes études — https://www.ephe.psl.eu
+# Official files: https://www.ephe.psl.eu/espace-documentation
+# Only black and white versions are published (no colour one).
+
+id         = "ephe"
+name       = "École pratique des hautes études"
+short_name = "EPHE"
+aliases    = [
+  "EPHE-PSL",
+  "École pratique des hautes études - PSL",
+]
+type      = "school"
+country   = "fr"
+city      = "Paris"
+region    = "Île-de-France"
+website   = "https://www.ephe.psl.eu"
+source    = "https://www.ephe.psl.eu/espace-documentation"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-black.png"
+variant = "black"
+default = true
+
+[[logos]]
+file    = "logo-white.png"
+variant = "white"

@@ -1,0 +1,71 @@
+# Université d'Évry Paris-Saclay — https://www.univ-evry.fr
+# Official files: https://www.univ-evry.fr/universite/luniversite-evry-paris-saclay/identite-visuelle.html
+# From the 2025 brand-identity page.
+
+id         = "universite-d-evry-paris-saclay"
+name       = "Université d'Évry Paris-Saclay"
+short_name = "Université d'Évry"
+aliases    = [
+  "UEVE",
+  "Évry Paris-Saclay",
+  "Université d'Évry-Val-d'Essonne",
+  "Évry",
+]
+type      = "university"
+country   = "fr"
+city      = "Évry-Courcouronnes"
+region    = "Île-de-France"
+website   = "https://www.univ-evry.fr"
+source    = "https://www.univ-evry.fr/universite/luniversite-evry-paris-saclay/identite-visuelle.html"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true
+
+[[logos]]
+file    = "logo-black.png"
+variant = "black"
+
+[[logos]]
+file    = "logo-white.png"
+variant = "white"
+
+# Components: no public logo of their own, so the university's logo is used.
+
+[[components]]
+id      = "ufr-droit-et-science-politique"
+name    = "UFR Droit et science politique"
+type    = "ufr"
+aliases = ["UFR DSP", "Droit"]
+
+[[components]]
+id      = "ufr-langues-arts-et-musique"
+name    = "UFR Langues, arts et musique"
+type    = "ufr"
+aliases = ["UFR LAM"]
+
+[[components]]
+id      = "ufr-sciences-et-technologies"
+name    = "UFR Sciences et technologies"
+type    = "ufr"
+aliases = ["UFR ST", "Sciences"]
+
+[[components]]
+id      = "ufr-sciences-de-l-homme-et-de-la-societe"
+name    = "UFR Sciences de l'homme et de la société"
+type    = "ufr"
+aliases = ["UFR SHS"]
+
+[[components]]
+id      = "iut-d-evry"
+name    = "IUT d'Évry Val d'Essonne"
+type    = "iut"
+aliases = ["IUT d'Évry", "IUT Évry", "IUT de Brétigny"]
+
+[[components]]
+id      = "iae-evry-paris-saclay"
+name    = "IAE Évry Paris-Saclay"
+type    = "institute"
+aliases = ["IAE Évry", "IAE"]

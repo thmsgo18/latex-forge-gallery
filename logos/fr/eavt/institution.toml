@@ -1,0 +1,25 @@
+# École d'architecture de la ville & des territoires Paris-Est — https://www.paris-est.archi.fr
+# Official files: https://www.paris-est.archi.fr/pratique/telechargements
+# The page offers a 468 px PNG and a 935 px CMYK JPEG of the same wordmark; the JPEG is used.
+
+id         = "eavt"
+name       = "École d'architecture de la ville & des territoires Paris-Est"
+short_name = "EAV&T"
+aliases    = [
+  "EAVT",
+  "ENSA Paris-Est",
+  "École d'architecture de Marne-la-Vallée",
+  "ENSA Marne-la-Vallée",
+]
+type      = "school"
+country   = "fr"
+city      = "Champs-sur-Marne"
+region    = "Île-de-France"
+website   = "https://www.paris-est.archi.fr"
+source    = "https://www.paris-est.archi.fr/pratique/telechargements"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.jpg"
+variant = "color"
+default = true

@@ -1,0 +1,64 @@
+# Université Sorbonne Nouvelle — https://www.sorbonne-nouvelle.fr
+# Official files: https://www.sorbonne-nouvelle.fr/espace-presse-24590.kjsp
+# From the press page (blue, black, white).
+
+id         = "universite-sorbonne-nouvelle"
+name       = "Université Sorbonne Nouvelle"
+short_name = "Sorbonne Nouvelle"
+aliases    = [
+  "Paris 3",
+  "Paris III",
+  "Sorbonne Nouvelle - Paris 3",
+]
+type      = "university"
+country   = "fr"
+city      = "Paris"
+region    = "Île-de-France"
+website   = "https://www.sorbonne-nouvelle.fr"
+source    = "https://www.sorbonne-nouvelle.fr/espace-presse-24590.kjsp"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true
+
+[[logos]]
+file    = "logo-black.png"
+variant = "black"
+
+[[logos]]
+file    = "logo-white.png"
+variant = "white"
+
+# Components: no public logo of their own, so the university's logo is used.
+
+[[components]]
+id      = "ufr-arts-et-medias"
+name    = "UFR Arts et médias"
+type    = "ufr"
+aliases = ["Arts et médias", "Cinéma", "Théâtre"]
+
+[[components]]
+id      = "ufr-litterature-linguistique-didactique"
+name    = "UFR Littérature, linguistique, didactique"
+type    = "ufr"
+aliases = ["LLD", "UFR LLD"]
+
+[[components]]
+id      = "ufr-langues-litteratures-cultures-et-societes-etrangeres"
+name    = "UFR Langues, littératures, cultures et sociétés étrangères"
+type    = "ufr"
+aliases = ["LLCSE", "UFR LLCSE"]
+
+[[components]]
+id      = "ecole-superieure-d-interpretes-et-de-traducteurs"
+name    = "École supérieure d'interprètes et de traducteurs"
+type    = "school"
+aliases = ["ESIT"]
+
+[[components]]
+id      = "institut-des-hautes-etudes-de-l-amerique-latine"
+name    = "Institut des hautes études de l'Amérique latine"
+type    = "institute"
+aliases = ["IHEAL"]

@@ -1,0 +1,27 @@
+# ESIEE Paris — https://www.esiee.fr
+# Official files: https://www.esiee.fr/presse
+# From the press page.
+
+id         = "esiee-paris"
+name       = "ESIEE Paris"
+short_name = "ESIEE"
+aliases    = [
+  "ESIEE-Paris",
+  "École supérieure d'ingénieurs en électrotechnique et électronique",
+]
+type      = "school"
+country   = "fr"
+city      = "Noisy-le-Grand"
+region    = "Île-de-France"
+website   = "https://www.esiee.fr"
+source    = "https://www.esiee.fr/presse"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.jpg"
+variant = "color"
+default = true
+
+[[logos]]
+file    = "logo-white.png"
+variant = "white"
