@@ -1,0 +1,28 @@
+# École nationale supérieure d'architecture de Paris-Belleville — https://www.paris-belleville.archi.fr
+# Official files: https://www.paris-belleville.archi.fr/communication/
+# Files from the communication kit (ensa-pb_Logo.zip); it holds black and white versions only.
+
+id         = "ensa-paris-belleville"
+name       = "École nationale supérieure d'architecture de Paris-Belleville"
+short_name = "ENSA Paris-Belleville"
+aliases    = [
+  "ENSAPB",
+  "ENSA-PB",
+  "Paris-Belleville",
+]
+type      = "school"
+country   = "fr"
+city      = "Paris"
+region    = "Île-de-France"
+website   = "https://www.paris-belleville.archi.fr"
+source    = "https://www.paris-belleville.archi.fr/communication/"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-black.png"
+variant = "black"
+default = true
+
+[[logos]]
+file    = "logo-white.png"
+variant = "white"
