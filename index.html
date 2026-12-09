@@ -26,6 +26,9 @@
 
     html { scroll-behavior: smooth; }
 
+    /* Pages and their controls are shown or hidden with the hidden attribute. */
+    [hidden] { display: none !important; }
+
     body {
       background: var(--bg);
       color: var(--text);
@@ -154,7 +157,7 @@
       pointer-events: none;
     }
 
-    #search {
+    .search-input {
       width: 100%;
       padding: 0.55rem 1rem 0.55rem 2.3rem;
       background: var(--card);
@@ -167,9 +170,9 @@
       transition: border-color 0.2s, box-shadow 0.2s;
     }
 
-    #search::placeholder { color: var(--muted); }
+    .search-input::placeholder { color: var(--muted); }
 
-    #search:focus {
+    .search-input:focus {
       border-color: var(--green);
       box-shadow: 0 0 0 3px var(--green-glow);
     }
@@ -540,12 +543,43 @@
       .brand-name { font-size: 2rem; }
       .modal-backdrop { padding: 0.75rem; }
     }
+    /* ── PAGE SWITCH (Templates | Logos) ─────────────── */
+    .page-switch {
+      align-self: center;
+      display: inline-flex;
+      gap: 4px;
+      padding: 4px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--card);
+    }
+    .switch-btn {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 0.5rem;
+      padding: 0.5rem 1.5rem;
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: color 0.15s, background 0.15s, box-shadow 0.2s;
+    }
+    .switch-btn:hover { color: var(--white); }
+    .switch-btn.active {
+      background: var(--green);
+      color: #000;
+      box-shadow: 0 0 18px rgba(57, 255, 20, 0.25);
+    }
+    .switch-count { font-size: 0.75rem; font-weight: 500; opacity: 0.7; }
+    .switch-btn:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+
     /* ── INSTITUTION LOGOS ───────────────────────────── */
     .section-title {
       color: var(--white);
       font-size: 1.35rem;
       font-weight: 700;
-      margin: 3.5rem 0 0.4rem;
+      margin: 0.5rem 0 0.4rem;
     }
     .section-intro {
       color: var(--muted);
@@ -569,8 +603,37 @@
     .logo-card details { font-size: 0.78rem; color: var(--text); margin: 0.2rem 0 0.6rem; }
     .logo-card summary { cursor: pointer; color: var(--muted); }
     .logo-card ul { list-style: none; margin-top: 0.4rem; }
-    .logo-card li { margin: 0.35rem 0; line-height: 1.35; }
-    .logo-card li code { display: block; color: var(--muted); font-size: 0.7rem; }
+    .logo-card li {
+      display: grid;
+      grid-template-columns: 76px 1fr;
+      gap: 0.65rem;
+      align-items: center;
+      margin: 0.45rem 0;
+      line-height: 1.35;
+    }
+    .logo-card li code { display: block; color: var(--muted); font-size: 0.7rem; word-break: break-all; }
+    .comp-thumb {
+      background: #ffffff;
+      border-radius: 4px;
+      height: 40px;
+      padding: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .comp-thumb img { max-width: 100%; max-height: 100%; object-fit: contain; }
+    .pdf-logo {
+      color: #555;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px dashed #bbb;
+      border-radius: 6px;
+      padding: 0.6rem 1rem;
+    }
+    .pdf-logo:hover { color: #000; border-color: #000; }
+    .comp-thumb em { color: #777; font-size: 0.6rem; font-style: normal; text-align: center; line-height: 1.1; }
   </style>
 </head>
 <body>
@@ -580,15 +643,17 @@
   <div class="brand">
     <img src="logo.png" alt="LaTeX Forge Gallery">
   </div>
-  <p class="header-tagline">
+  <p class="header-tagline" data-view="templates">
     A curated collection of <strong id="tagline-count">templates</strong> &mdash; install instantly with the latex-forge CLI.
+  </p>
+  <p class="header-tagline" data-view="logos" hidden>
+    Official logos of <strong id="tagline-logo-count">institutions</strong> and their UFR, faculties and IUT &mdash; on your title page in one command.
   </p>
   <div class="header-actions">
     <a class="btn-ghost" href="https://github.com/thmsgo18/latex-forge" target="_blank" rel="noopener">
       <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
       latex-forge CLI
     </a>
-    <a class="btn-ghost" href="#logos">University logos</a>
     <a class="btn-solid" href="https://github.com/thmsgo18/latex-forge-gallery" target="_blank" rel="noopener">
       <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
       View on GitHub
@@ -596,27 +661,44 @@
   </div>
 </header>
 
-<!-- ── CONTROLS ─────────────────────────────────────────── -->
+<!-- ── CONTROLS: page switch, then the current page's search and filters ── -->
 <div class="controls">
   <div class="controls-inner">
-    <div class="search-wrap">
+    <nav class="page-switch" aria-label="Gallery pages">
+      <a class="switch-btn active" href="#templates" data-page="templates" aria-current="page">
+        Templates <span class="switch-count" id="switch-count-templates"></span>
+      </a>
+      <a class="switch-btn" href="#logos" data-page="logos">
+        Logos <span class="switch-count" id="switch-count-logos"></span>
+      </a>
+    </nav>
+    <div class="search-wrap" data-view="templates">
       <svg class="search-icon" width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="9" cy="9" r="6"/><path d="m15 15 4 4"/></svg>
-      <input id="search" type="text" placeholder="Search templates…" autocomplete="off" spellcheck="false">
+      <input id="search" class="search-input" type="text" placeholder="Search templates…" autocomplete="off" spellcheck="false">
     </div>
-    <div class="filters" id="filters"></div>
+    <div class="filters" id="filters" data-view="templates"></div>
+    <div class="search-wrap" data-view="logos" hidden>
+      <svg class="search-icon" width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="9" cy="9" r="6"/><path d="m15 15 4 4"/></svg>
+      <input id="logo-search" class="search-input" type="text" placeholder="Search a university, a UFR, an IUT, an acronym, a city…" autocomplete="off" spellcheck="false">
+    </div>
+    <div class="filters" id="logo-filters" data-view="logos" hidden></div>
   </div>
 </div>
 
 <!-- ── MAIN ─────────────────────────────────────────────── -->
 <div class="main-wrap">
-  <p class="stats" id="stats"></p>
-  <div class="grid" id="grid"></div>
+  <!-- Page: templates -->
+  <section id="page-templates" data-view="templates">
+    <p class="stats" id="stats"></p>
+    <div class="grid" id="grid"></div>
+  </section>
 
-  <section id="logos">
+  <!-- Page: institution logos -->
+  <section id="page-logos" data-view="logos" hidden>
     <h2 class="section-title">Institution logos</h2>
     <p class="section-intro">
       Official logos of universities and of their UFR, faculties and IUT. Choose yours once with
-      <code>latex-forge logo use &lt;ref&gt;</code> (or in VS Code, <em>Edit Profile</em>): every new project
+      <code>latex-forge logo use &lt;ref&gt;</code> (or in VS Code, <em>Browse Logo Gallery</em>): every new project
       gets them on its title page. Yours is missing?
       <a href="https://github.com/thmsgo18/latex-forge-gallery/blob/main/CONTRIBUTING.md#adding-your-institutions-logos" target="_blank" rel="noopener">Add it</a>
       or <a href="https://github.com/thmsgo18/latex-forge-gallery/issues/new?template=logo-request.yml" target="_blank" rel="noopener">ask for it</a>.
@@ -706,6 +788,7 @@ function updateMeta() {
 
   const countEl = document.getElementById('tagline-count');
   if (countEl) countEl.textContent = total + ' ' + word;
+  document.getElementById('switch-count-templates').textContent = total;
 
   const metaDesc = document.getElementById('meta-description');
   if (metaDesc) {
@@ -742,7 +825,7 @@ function filterBtn(val, label, active) {
   b.dataset.cat = val;
   b.addEventListener('click', () => {
     activecat = val;
-    document.querySelectorAll('.filter-btn')
+    b.parentElement.querySelectorAll('.filter-btn')
       .forEach(x => x.classList.toggle('active', x.dataset.cat === val));
     render();
   });
@@ -753,50 +836,128 @@ function filterBtn(val, label, active) {
 document.getElementById('search').addEventListener('input', e => {
   query = e.target.value.toLowerCase().trim();
   render();
-  renderLogos();
 });
 
 // ── Institution logos (logos.json, generated by scripts/build_logos_index.py) ──
+const LOGO_TYPES = [
+  ['university', 'Universities'],
+  ['school', 'Schools'],
+  ['institute', 'Institutes'],
+  ['other', 'Other'],
+];
+
 let institutions = [];
+let logoQuery    = '';
+let logoType     = 'all';
 
 fetch('./logos.json')
   .then(r => r.json())
-  .then(d => { institutions = d.institutions || []; renderLogos(); })
-  .catch(() => { document.getElementById('logos').hidden = true; });
+  .then(d => {
+    institutions = d.institutions || [];
+    const n = institutions.length;
+    document.getElementById('tagline-logo-count').textContent = n + (n === 1 ? ' institution' : ' institutions');
+    document.getElementById('switch-count-logos').textContent = n;
+    buildLogoFilters();
+    renderLogos();
+  })
+  .catch(() => {
+    document.getElementById('logo-stats').textContent = 'The logo catalogue could not be loaded.';
+  });
+
+document.getElementById('logo-search').addEventListener('input', e => {
+  logoQuery = e.target.value;
+  renderLogos();
+});
+
+function buildLogoFilters() {
+  const wrap = document.getElementById('logo-filters');
+  wrap.innerHTML = '';
+  const chip = (val, label) => {
+    const b = document.createElement('button');
+    b.className = 'filter-btn' + (val === logoType ? ' active' : '');
+    b.textContent = label;
+    b.addEventListener('click', () => {
+      logoType = val;
+      wrap.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('active', x === b));
+      renderLogos();
+    });
+    return b;
+  };
+  wrap.appendChild(chip('all', 'All (' + institutions.length + ')'));
+  LOGO_TYPES.forEach(([val, label]) => {
+    const n = institutions.filter(i => i.type === val).length;
+    if (n) wrap.appendChild(chip(val, label + ' (' + n + ')'));
+  });
+}
 
 // Same matching rule as the CLI: case, accents and punctuation ignored.
 function normalize(text) {
-  return String(text || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
+  return String(text || '').normalize('NFKD').replace(/[̀-ͯ]/g, '')
     .toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 }
 
 function renderLogos() {
-  const words = normalize(query).split(' ').filter(Boolean);
-  const list = institutions.filter(inst => {
-    if (!words.length) return true;
-    const hay = normalize([inst.name, inst.short_name, inst.city, inst.id, ...(inst.aliases || []),
-      ...inst.components.flatMap(c => [c.name, ...(c.aliases || [])])].join(' '));
-    return words.every(w => hay.includes(w));
+  const words = normalize(logoQuery).split(' ').filter(Boolean);
+  const shown = [];
+  institutions.forEach(inst => {
+    if (logoType !== 'all' && inst.type !== logoType) return;
+    const own = normalize([inst.name, inst.short_name, inst.city, inst.id, ...(inst.aliases || [])].join(' '));
+    const ownMatch = words.every(w => own.includes(w));
+    // Components found by the search (when the institution alone doesn't match).
+    const matched = ownMatch ? [] : (inst.components || []).filter(c => {
+      const hay = own + ' ' + normalize([c.name, c.id, c.type, ...(c.aliases || [])].join(' '));
+      return words.every(w => hay.includes(w));
+    });
+    if (ownMatch || matched.length) shown.push([inst, matched]);
   });
-  list.sort((a, b) => normalize(a.name).localeCompare(normalize(b.name)));
+  shown.sort((a, b) => normalize(a[0].name).localeCompare(normalize(b[0].name)));
 
   const n = institutions.length;
   document.getElementById('logo-stats').innerHTML =
-    'Showing <em>' + list.length + '</em> of <em>' + n + '</em> ' + (n === 1 ? 'institution' : 'institutions');
+    'Showing <em>' + shown.length + '</em> of <em>' + n + '</em> ' + (n === 1 ? 'institution' : 'institutions');
   const grid = document.getElementById('logo-grid');
   grid.innerHTML = '';
-  list.forEach(inst => grid.appendChild(makeLogoCard(inst)));
+  if (!shown.length) {
+    grid.innerHTML =
+      '<div class="empty">' +
+        '<div class="empty-symbol">∅</div>' +
+        '<h3>No institution found</h3>' +
+        '<p>Try an acronym or a former name, or <a href="https://github.com/thmsgo18/latex-forge-gallery/issues/new?template=logo-request.yml" target="_blank" rel="noopener">ask for yours to be added</a>.</p>' +
+      '</div>';
+    return;
+  }
+  shown.forEach(([inst, matched]) => grid.appendChild(makeLogoCard(inst, matched)));
 }
 
-function makeLogoCard(inst) {
+// Browsers can't show a PDF in <img>: a PDF logo gets a link to the file instead.
+function logoImg(logo, alt) {
+  if (/\.pdf$/i.test(logo.path)) {
+    return '<a class="pdf-logo" href="' + esc(logo.path) + '" target="_blank" rel="noopener" ' +
+      'title="Vector logo (PDF): open it">PDF</a>';
+  }
+  return '<img src="' + esc(logo.path) + '" alt="' + esc(alt) + '" loading="lazy">';
+}
+
+function compThumb(comp) {
+  const logo = (comp.logos || []).find(l => l.default) || (comp.logos || [])[0];
+  return '<div class="comp-thumb">' +
+    (logo ? logoImg(logo, comp.name + ' logo') : '<em>university logo</em>') +
+  '</div>';
+}
+
+function makeLogoCard(inst, matched) {
   const logo = (inst.logos || []).find(l => l.default) || (inst.logos || [])[0];
   const useCmd = 'latex-forge logo use ' + inst.id;
   const comps = inst.components || [];
+  const list = matched.length ? matched : comps;
+  const summary = matched.length
+    ? matched.length + ' of ' + comps.length + ' components match'
+    : comps.length + (comps.length === 1 ? ' component' : ' components');
   const el = document.createElement('article');
   el.className = 'card logo-card';
   el.innerHTML =
     '<div class="logo-tile">' +
-      (logo ? '<img src="' + esc(logo.path) + '" alt="' + esc(inst.name) + ' logo" loading="lazy">' : '') +
+      (logo ? logoImg(logo, inst.name + ' logo') : '') +
     '</div>' +
     '<div class="card-body">' +
       '<div class="card-badges">' +
@@ -805,9 +966,9 @@ function makeLogoCard(inst) {
       '</div>' +
       '<h3 class="card-name">' + esc(inst.name) + '</h3>' +
       (comps.length
-        ? '<details><summary>' + comps.length + (comps.length === 1 ? ' component' : ' components') + '</summary><ul>' +
-            comps.map(c => '<li>' + esc(c.name) + (c.logos.length ? '' : ' <em>(university logo)</em>') +
-              '<code>latex-forge logo use ' + esc(inst.id + '/' + c.id) + '</code></li>').join('') +
+        ? '<details' + (matched.length ? ' open' : '') + '><summary>' + summary + '</summary><ul>' +
+            list.map(c => '<li>' + compThumb(c) + '<div>' + esc(c.name) +
+              '<code>latex-forge logo use ' + esc(inst.id + '/' + c.id) + '</code></div></li>').join('') +
           '</ul></details>'
         : '') +
       '<div class="card-install">' +
@@ -818,6 +979,36 @@ function makeLogoCard(inst) {
   el.querySelector('[data-copy]').addEventListener('click', e => copyText(useCmd, e.currentTarget));
   return el;
 }
+
+// ── Pages: #templates (default) and #logos ─────────────────────────────────────
+// The hash picks the page, so each one has its own address, the back button
+// works, and old links to #logos still open the logos.
+const PAGE_TITLES = {
+  templates: 'LaTeX Forge — Template Gallery',
+  logos:     'LaTeX Forge — Institution Logos',
+};
+
+function currentPage() {
+  return location.hash === '#logos' ? 'logos' : 'templates';
+}
+
+function showPage(page) {
+  document.querySelectorAll('[data-view]').forEach(el => { el.hidden = el.dataset.view !== page; });
+  document.querySelectorAll('.switch-btn').forEach(a => {
+    const active = a.dataset.page === page;
+    a.classList.toggle('active', active);
+    if (active) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+  });
+  document.title = PAGE_TITLES[page];
+  // Keep the switch in view: if the reader had scrolled down, go back to the top of the page.
+  const controls = document.querySelector('.controls');
+  if (window.scrollY > controls.offsetTop) {
+    window.scrollTo({ top: controls.offsetTop, behavior: 'instant' });
+  }
+}
+
+window.addEventListener('hashchange', () => showPage(currentPage()));
+showPage(currentPage());
 
 // ── Render ─────────────────────────────────────────────────────────────────────
 function render() {

@@ -36,7 +36,7 @@ C'est le registre officiel de templates de l'écosystème [LaTeX Forge](https://
 
 | | |
 |---|---|
-| 🌐 [**Site de la galerie**](https://thmsgo18.github.io/latex-forge-gallery/) | Parcourir, filtrer et prévisualiser chaque template |
+| 🌐 [**Site de la galerie**](https://thmsgo18.github.io/latex-forge-gallery/) | Parcourir, filtrer et prévisualiser chaque template, et les [logos d'établissements](https://thmsgo18.github.io/latex-forge-gallery/#logos) |
 | ⌨️ [**CLI latex-forge**](https://github.com/thmsgo18/latex-forge) | Installer des templates et créer des projets depuis le terminal |
 | 🧩 [**Extension VS Code**](https://github.com/thmsgo18/latex-forge-vscode) | Parcourir cette galerie et installer des templates **sans aucun terminal** |
 
@@ -206,7 +206,7 @@ Suite de 8 templates pour les documents standard du Projet Informatique L3 à l'
 
 ## Logos d'établissements
 
-Le dossier [`logos/`](logos/) est un catalogue de logos officiels d'universités et de leurs composantes (UFR, facultés, IUT…), en commençant par les universités de Paris et d'Île-de-France. Choisissez le vôtre une fois : chaque nouveau projet latex-forge reçoit ses logos dans `assets/logos/`, déjà placés sur la page de titre.
+Le dossier [`logos/`](logos/) est un catalogue de logos officiels d'universités et de leurs composantes (UFR, facultés, IUT…), en commençant par les universités de Paris et d'Île-de-France. Choisissez le vôtre une fois : chaque nouveau projet latex-forge reçoit ses logos dans `assets/logos/`, déjà placés sur la page de titre. Parcourez-les sur la [page Logos du site](https://thmsgo18.github.io/latex-forge-gallery/#logos) ou, dans VS Code, avec **LaTeX Forge: Browse Logo Gallery**.
 
 ```bash
 latex-forge logo search "paris cite maths"
