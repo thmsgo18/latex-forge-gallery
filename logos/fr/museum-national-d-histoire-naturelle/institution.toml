@@ -1,0 +1,24 @@
+# Muséum national d'histoire naturelle — https://www.mnhn.fr
+# Official files: https://design.mnhn.fr/fr/fondamentaux/logos
+# The emblem from the Muséum's design system, published only as SVG: converted to PDF with rsvg-convert, unchanged. Black only.
+
+id         = "museum-national-d-histoire-naturelle"
+name       = "Muséum national d'histoire naturelle"
+short_name = "MNHN"
+aliases    = [
+  "Muséum",
+  "Jardin des plantes",
+  "Muséum d'histoire naturelle",
+]
+type      = "institute"
+country   = "fr"
+city      = "Paris"
+region    = "Île-de-France"
+website   = "https://www.mnhn.fr"
+source    = "https://design.mnhn.fr/fr/fondamentaux/logos"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-black.pdf"
+variant = "black"
+default = true

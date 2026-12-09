@@ -1,0 +1,93 @@
+# CY Cergy Paris Université — https://www.cyu.fr
+# Official files: https://initiative.cyu.fr/presse-2
+# Colour logo from the press kit; the charter forbids separating 'CY' from 'Cergy Paris Université'.
+
+id         = "cy-cergy-paris-universite"
+name       = "CY Cergy Paris Université"
+short_name = "CY"
+aliases    = [
+  "CYU",
+  "Université de Cergy-Pontoise",
+  "UCP",
+  "Cergy",
+]
+type      = "university"
+country   = "fr"
+city      = "Cergy"
+region    = "Île-de-France"
+website   = "https://www.cyu.fr"
+source    = "https://initiative.cyu.fr/presse-2"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.jpg"
+variant = "color"
+default = true
+
+# Components: no public logo of their own, so the university's logo is used.
+
+[[components]]
+id      = "cy-droit"
+name    = "CY Faculté de droit"
+type    = "faculty"
+aliases = ["Faculté de droit", "Droit"]
+
+[[components]]
+id      = "cy-fe2i"
+name    = "CY Faculté des études internationales et interculturelles"
+type    = "faculty"
+aliases = ["FE2I", "Langues"]
+
+[[components]]
+id      = "cy-lettres-et-sciences-humaines"
+name    = "CY Lettres et sciences humaines"
+type    = "faculty"
+aliases = ["LSH", "Lettres"]
+
+[[components]]
+id      = "cy-tech"
+name    = "CY Tech"
+type    = "school"
+aliases = ["École d'ingénieurs", "EISTI"]
+
+[[components]]
+id      = "cy-tech-institut-economie-gestion"
+name    = "CY Tech Institut économie-gestion"
+type    = "institute"
+aliases = ["IEG", "Économie", "Gestion"]
+
+[[components]]
+id      = "cy-tech-institut-sciences-et-techniques"
+name    = "CY Tech Institut sciences et techniques"
+type    = "institute"
+aliases = ["Sciences et techniques"]
+
+[[components]]
+id      = "iut-de-cergy-pontoise"
+name    = "CY IUT de Cergy-Pontoise"
+type    = "iut"
+aliases = ["IUT de Cergy", "IUT Cergy-Pontoise"]
+
+[[components]]
+id      = "cy-epss"
+name    = "CY EPSS - École pratique de service social"
+type    = "school"
+aliases = ["EPSS"]
+
+[[components]]
+id      = "cy-ileps"
+name    = "CY ILEPS"
+type    = "school"
+aliases = ["ILEPS"]
+
+[[components]]
+id      = "cy-insei"
+name    = "CY INSEI"
+type    = "school"
+aliases = ["INSEI"]
+
+[[components]]
+id      = "inspe-de-l-academie-de-versailles"
+name    = "INSPÉ de l'académie de Versailles"
+type    = "school"
+aliases = ["INSPÉ Versailles", "INSPE"]

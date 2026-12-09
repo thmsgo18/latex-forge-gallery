@@ -1,0 +1,23 @@
+# Télécom Paris — https://www.telecom-paris.fr
+# Official files: https://www.telecom-paris.fr/fr/ecole/bref/logos
+# Web logo (770 px) from the logotypes page, with the IP Paris block; other formats on request.
+
+id         = "telecom-paris"
+name       = "Télécom Paris"
+aliases    = [
+  "Télécom ParisTech",
+  "ENST",
+  "Telecom Paris",
+]
+type      = "school"
+country   = "fr"
+city      = "Palaiseau"
+region    = "Île-de-France"
+website   = "https://www.telecom-paris.fr"
+source    = "https://www.telecom-paris.fr/fr/ecole/bref/logos"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true
