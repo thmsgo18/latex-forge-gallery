@@ -2,6 +2,43 @@
   "version": 1,
   "institutions": [
     {
+      "id": "agroparistech",
+      "name": "AgroParisTech",
+      "short_name": "",
+      "aliases": [
+        "APT",
+        "Institut des sciences et industries du vivant et de l'environnement",
+        "INA P-G"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Palaiseau",
+      "region": "Île-de-France",
+      "website": "https://www.agroparistech.fr",
+      "source": "https://www.agroparistech.fr/presse",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/agroparistech/logo-color.png",
+          "sha256": "e1ea6bdc73f5e2c25fb1ce7ab34b94080e5de5182189452d99e8dc8155ae5f9e"
+        },
+        {
+          "variant": "black",
+          "default": false,
+          "path": "logos/fr/agroparistech/logo-black.png",
+          "sha256": "141328d7e4fd351f5ffbea5211cb9fefbfde5900d70ba5f7010dea09617f25bf"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/agroparistech/logo-white.png",
+          "sha256": "e08f0b984bacd84b015eee09fc02156f1437f6b82a0e4f7cce990ae88d7cb5c0"
+        }
+      ],
+      "components": []
+    },
+    {
       "id": "eavt",
       "name": "École d'architecture de la ville & des territoires Paris-Est",
       "short_name": "EAV&T",
@@ -49,6 +86,37 @@
           "default": true,
           "path": "logos/fr/ecole-nationale-veterinaire-d-alfort/logo-color.png",
           "sha256": "0dfcbe9ee78fa4729af8c3009e7942cdd5493b77ff9a3f491b798b5ac8929270"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "ecole-polytechnique",
+      "name": "École polytechnique",
+      "short_name": "X",
+      "aliases": [
+        "Polytechnique",
+        "l'X",
+        "Institut polytechnique de Paris - École polytechnique"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Palaiseau",
+      "region": "Île-de-France",
+      "website": "https://www.polytechnique.edu",
+      "source": "https://www.polytechnique.edu/en/press-room/media-kit",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/ecole-polytechnique/logo-color.png",
+          "sha256": "9a086b0605e5ed73a989c50a618c5b91751856078adf3db17dd3b5f6724b5cb6"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/ecole-polytechnique/logo-white.png",
+          "sha256": "9fb8c1126995cc666dd8c6c41f2f487fae6a4189abf42c8cbd43718b905d6057"
         }
       ],
       "components": []
@@ -118,8 +186,7 @@
       "aliases": [
         "EM Lyon",
         "EM Lyon Business School",
-        "emlyon Paris",
-        "Campus Paris"
+        "emlyon Paris"
       ],
       "type": "school",
       "country": "fr",
@@ -133,6 +200,74 @@
           "default": true,
           "path": "logos/fr/emlyon-business-school/logo-color.png",
           "sha256": "1a34ff5d8751a6925c965b5aae6a8db387fcf72c3667f62f254f34326caef034"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "ensa-paris-belleville",
+      "name": "École nationale supérieure d'architecture de Paris-Belleville",
+      "short_name": "ENSA Paris-Belleville",
+      "aliases": [
+        "ENSAPB",
+        "ENSA-PB",
+        "Paris-Belleville"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Paris",
+      "region": "Île-de-France",
+      "website": "https://www.paris-belleville.archi.fr",
+      "source": "https://www.paris-belleville.archi.fr/communication/",
+      "logos": [
+        {
+          "variant": "black",
+          "default": true,
+          "path": "logos/fr/ensa-paris-belleville/logo-black.png",
+          "sha256": "c2ebf0c4437e60e7cccbca8efa023dcea72908039fe2b9a05308a4580741a0aa"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/ensa-paris-belleville/logo-white.png",
+          "sha256": "cfda251a750d0ee5d6049b05172de41fb132adaa117bf93afe2cf61be1b32515"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "ensta",
+      "name": "ENSTA",
+      "short_name": "",
+      "aliases": [
+        "ENSTA Paris",
+        "ENSTA ParisTech",
+        "École nationale supérieure de techniques avancées"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Palaiseau",
+      "region": "Île-de-France",
+      "website": "https://www.ensta.fr",
+      "source": "https://www.ensta.fr/logo-et-charte-graphique",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/ensta/logo-color.png",
+          "sha256": "608436392df3fdb00022b4770450d2fb39a70b187710a9ea07f8edd2b652013e"
+        },
+        {
+          "variant": "black",
+          "default": false,
+          "path": "logos/fr/ensta/logo-black.png",
+          "sha256": "cd7062dcf9fbdfaba22ae7f249decb5e8f1e141579b792c82f348690436eb4ad"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/ensta/logo-white.png",
+          "sha256": "9a8f9c9eea71779cde6354a7e1706d340d1e563009628c963d13d4d9b5224f6c"
         }
       ],
       "components": []
@@ -166,6 +301,60 @@
         }
       ],
       "components": []
+    },
+    {
+      "id": "escp-business-school",
+      "name": "ESCP Business School",
+      "short_name": "ESCP",
+      "aliases": [
+        "ESCP Europe",
+        "ESCP-EAP",
+        "École supérieure de commerce de Paris"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Paris",
+      "region": "Île-de-France",
+      "website": "https://escp.eu",
+      "source": "https://escp.eu/toolkit-logos",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/escp-business-school/logo-color.png",
+          "sha256": "e06267b2d1a5728832ce92b693141fa0aebe762a614ea46a84874dcb166c2246"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/escp-business-school/logo-white.png",
+          "sha256": "7bfcd337421dc6c361c78bd619ac39beb07d15b2d557c760eb4426bf56b7a3fe"
+        }
+      ],
+      "components": [
+        {
+          "id": "escp-school-of-technology",
+          "name": "ESCP School of Technology",
+          "type": "school",
+          "aliases": [
+            "School of Technology"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/escp-business-school/escp-school-of-technology/logo-color.png",
+              "sha256": "795718d13aa367914ae187b27e92c7228bcb21315c9f6c852677c06a1807f35f"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/escp-business-school/escp-school-of-technology/logo-white.png",
+              "sha256": "5f12487053c1816f2894d9ae74da961a1e3387766efb1f526a08b121495e00c3"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "esiee-paris",
@@ -286,6 +475,29 @@
           "default": false,
           "path": "logos/fr/mines-paris-psl/logo-white.png",
           "sha256": "2a0bc2296447afe36e99110118de37248587d8d7a98a3ee68862067156ddc815"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "skema-business-school",
+      "name": "SKEMA Business School",
+      "short_name": "SKEMA",
+      "aliases": [
+        "SKEMA Paris"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Paris",
+      "region": "Île-de-France",
+      "website": "https://www.skema.edu",
+      "source": "https://reveal.skema.edu/en/",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/skema-business-school/logo-color.jpg",
+          "sha256": "f6cb514b44eb2d7da36c29096f98c655392cc79b44024b973771277780b21778"
         }
       ],
       "components": []

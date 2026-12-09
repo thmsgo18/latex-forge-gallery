@@ -1,0 +1,31 @@
+# AgroParisTech — https://www.agroparistech.fr
+# Official files: https://www.agroparistech.fr/presse
+# Files from the logo pack (logos_agroparistech.zip) on the press page: Positif, Noir, Blanc.
+
+id         = "agroparistech"
+name       = "AgroParisTech"
+aliases    = [
+  "APT",
+  "Institut des sciences et industries du vivant et de l'environnement",
+  "INA P-G",
+]
+type      = "school"
+country   = "fr"
+city      = "Palaiseau"
+region    = "Île-de-France"
+website   = "https://www.agroparistech.fr"
+source    = "https://www.agroparistech.fr/presse"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true
+
+[[logos]]
+file    = "logo-black.png"
+variant = "black"
+
+[[logos]]
+file    = "logo-white.png"
+variant = "white"

@@ -1,0 +1,22 @@
+# SKEMA Business School — https://www.skema.edu
+# Official files: https://reveal.skema.edu/en/
+# Logo of the 2026 identity, from the media pack (SKEMA-Media-Pack.zip). One logo for all campuses.
+
+id         = "skema-business-school"
+name       = "SKEMA Business School"
+short_name = "SKEMA"
+aliases    = [
+  "SKEMA Paris",
+]
+type      = "school"
+country   = "fr"
+city      = "Paris"
+region    = "Île-de-France"
+website   = "https://www.skema.edu"
+source    = "https://reveal.skema.edu/en/"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.jpg"
+variant = "color"
+default = true

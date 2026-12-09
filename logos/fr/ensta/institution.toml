@@ -1,0 +1,31 @@
+# ENSTA — https://www.ensta.fr
+# Official files: https://www.ensta.fr/logo-et-charte-graphique
+# ENSTA Paris and ENSTA Bretagne merged into ENSTA on 1 January 2025. Horizontal RGB PNGs from LogoENSTA_RVB.zip; the logo includes the IP Paris block.
+
+id         = "ensta"
+name       = "ENSTA"
+aliases    = [
+  "ENSTA Paris",
+  "ENSTA ParisTech",
+  "École nationale supérieure de techniques avancées",
+]
+type      = "school"
+country   = "fr"
+city      = "Palaiseau"
+region    = "Île-de-France"
+website   = "https://www.ensta.fr"
+source    = "https://www.ensta.fr/logo-et-charte-graphique"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true
+
+[[logos]]
+file    = "logo-black.png"
+variant = "black"
+
+[[logos]]
+file    = "logo-white.png"
+variant = "white"

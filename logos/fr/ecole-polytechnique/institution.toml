@@ -1,0 +1,28 @@
+# École polytechnique — https://www.polytechnique.edu
+# Official files: https://www.polytechnique.edu/en/press-room/media-kit
+# Files from the media kit's web logo kit (Kit_logo_web_horizontal.zip); the logo includes the IP Paris block.
+
+id         = "ecole-polytechnique"
+name       = "École polytechnique"
+short_name = "X"
+aliases    = [
+  "Polytechnique",
+  "l'X",
+  "Institut polytechnique de Paris - École polytechnique",
+]
+type      = "school"
+country   = "fr"
+city      = "Palaiseau"
+region    = "Île-de-France"
+website   = "https://www.polytechnique.edu"
+source    = "https://www.polytechnique.edu/en/press-room/media-kit"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true
+
+[[logos]]
+file    = "logo-white.png"
+variant = "white"

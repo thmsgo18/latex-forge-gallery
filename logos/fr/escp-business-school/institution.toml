@@ -1,0 +1,43 @@
+# ESCP Business School — https://escp.eu
+# Official files: https://escp.eu/toolkit-logos
+# Web PNGs from the logo kit (ESCP-LOGOS-KIT-FOR-PARTNERS.zip). One logo for all campuses.
+
+id         = "escp-business-school"
+name       = "ESCP Business School"
+short_name = "ESCP"
+aliases    = [
+  "ESCP Europe",
+  "ESCP-EAP",
+  "École supérieure de commerce de Paris",
+]
+type      = "school"
+country   = "fr"
+city      = "Paris"
+region    = "Île-de-France"
+website   = "https://escp.eu"
+source    = "https://escp.eu/toolkit-logos"
+retrieved = "2026-12-09"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true
+
+[[logos]]
+file    = "logo-white.png"
+variant = "white"
+
+[[components]]
+id      = "escp-school-of-technology"
+name    = "ESCP School of Technology"
+type    = "school"
+aliases = ["School of Technology"]
+
+[[components.logos]]
+file    = "escp-school-of-technology/logo-color.png"
+variant = "color"
+default = true
+
+[[components.logos]]
+file    = "escp-school-of-technology/logo-white.png"
+variant = "white"
