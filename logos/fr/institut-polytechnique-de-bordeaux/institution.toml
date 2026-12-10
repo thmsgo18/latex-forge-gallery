@@ -1,0 +1,157 @@
+id = "institut-polytechnique-de-bordeaux"
+name = "Institut polytechnique de Bordeaux"
+short_name = "Bordeaux INP"
+aliases = ["INP Bordeaux", "IPB"]
+type = "institute"
+country = "fr"
+city = "Talence"
+region = "Nouvelle-Aquitaine"
+website = "https://www.bordeaux-inp.fr"
+source = "https://www.bordeaux-inp.fr/fr/outils-de-communication"
+retrieved = "2026-12-10"
+
+[[logos]]
+file = "logo-color.pdf"
+variant = "color"
+default = true
+
+[[logos]]
+file = "logo-black.pdf"
+variant = "black"
+
+[[logos]]
+file = "logo-white.pdf"
+variant = "white"
+
+[[components]]
+id = "ecole-nationale-superieure-de-cognitique"
+name = "École nationale supérieure de cognitique"
+type = "school"
+aliases = ["ENSC"]
+
+[[components.logos]]
+file = "ecole-nationale-superieure-de-cognitique/logo-color.pdf"
+variant = "color"
+default = true
+
+[[components.logos]]
+file = "ecole-nationale-superieure-de-cognitique/logo-black.pdf"
+variant = "black"
+
+[[components.logos]]
+file = "ecole-nationale-superieure-de-cognitique/logo-white.pdf"
+variant = "white"
+
+[[components]]
+id = "ecole-nationale-superieure-de-materiaux-d-agroalimentaire-et-de-chimie"
+name = "École nationale supérieure de matériaux, d’agroalimentaire et de chimie"
+type = "school"
+aliases = ["ENSMAC", "ENSCBP"]
+
+[[components.logos]]
+file = "ecole-nationale-superieure-de-materiaux-d-agroalimentaire-et-de-chimie/logo-color.pdf"
+variant = "color"
+default = true
+
+[[components.logos]]
+file = "ecole-nationale-superieure-de-materiaux-d-agroalimentaire-et-de-chimie/logo-black.pdf"
+variant = "black"
+
+[[components.logos]]
+file = "ecole-nationale-superieure-de-materiaux-d-agroalimentaire-et-de-chimie/logo-white.pdf"
+variant = "white"
+
+[[components]]
+id = "ecole-nationale-superieure-en-environnement-georessources-et-ingenierie-du-developpement-durable"
+name = "École nationale supérieure en environnement, géoressources et ingénierie du développement durable"
+type = "school"
+aliases = ["ENSEGID"]
+
+[[components.logos]]
+file = "ecole-nationale-superieure-en-environnement-georessources-et-ingenierie-du-developpement-durable/logo-color.pdf"
+variant = "color"
+default = true
+
+[[components.logos]]
+file = "ecole-nationale-superieure-en-environnement-georessources-et-ingenierie-du-developpement-durable/logo-black.pdf"
+variant = "black"
+
+[[components.logos]]
+file = "ecole-nationale-superieure-en-environnement-georessources-et-ingenierie-du-developpement-durable/logo-white.pdf"
+variant = "white"
+
+[[components]]
+id = "enseirb-matmeca"
+name = "École nationale supérieure d’électronique, informatique, télécommunications, mathématique et mécanique de Bordeaux"
+type = "school"
+aliases = ["ENSEIRB-MATMECA", "ENSEIRB", "MATMECA"]
+
+[[components.logos]]
+file = "enseirb-matmeca/logo-color.pdf"
+variant = "color"
+default = true
+
+[[components.logos]]
+file = "enseirb-matmeca/logo-black.pdf"
+variant = "black"
+
+[[components.logos]]
+file = "enseirb-matmeca/logo-white.pdf"
+variant = "white"
+
+[[components]]
+id = "ecole-nationale-superieure-pour-la-performance-industrielle-et-la-maintenance-aeronautique"
+name = "École nationale supérieure pour la performance industrielle et la maintenance aéronautique"
+type = "school"
+aliases = ["ENSPIMA"]
+
+[[components.logos]]
+file = "ecole-nationale-superieure-pour-la-performance-industrielle-et-la-maintenance-aeronautique/logo-color.pdf"
+variant = "color"
+default = true
+
+[[components.logos]]
+file = "ecole-nationale-superieure-pour-la-performance-industrielle-et-la-maintenance-aeronautique/logo-black.pdf"
+variant = "black"
+
+[[components.logos]]
+file = "ecole-nationale-superieure-pour-la-performance-industrielle-et-la-maintenance-aeronautique/logo-white.pdf"
+variant = "white"
+
+[[components]]
+id = "ecole-nationale-superieure-de-technologie-des-biomolecules-de-bordeaux"
+name = "École nationale supérieure des technologies des biomolécules de Bordeaux"
+type = "school"
+aliases = ["ENSTBB"]
+
+[[components.logos]]
+file = "ecole-nationale-superieure-de-technologie-des-biomolecules-de-bordeaux/logo-color.pdf"
+variant = "color"
+default = true
+
+[[components.logos]]
+file = "ecole-nationale-superieure-de-technologie-des-biomolecules-de-bordeaux/logo-black.pdf"
+variant = "black"
+
+[[components.logos]]
+file = "ecole-nationale-superieure-de-technologie-des-biomolecules-de-bordeaux/logo-white.pdf"
+variant = "white"
+
+[[components]]
+id = "la-prepa-des-inp"
+name = "La Prépa des INP"
+type = "other"
+aliases = ["Cycle préparatoire de Bordeaux"]
+
+[[components.logos]]
+file = "la-prepa-des-inp/logo-color.pdf"
+variant = "color"
+default = true
+
+[[components.logos]]
+file = "la-prepa-des-inp/logo-black.pdf"
+variant = "black"
+
+[[components.logos]]
+file = "la-prepa-des-inp/logo-white.pdf"
+variant = "white"

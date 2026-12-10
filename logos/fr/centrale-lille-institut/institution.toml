@@ -1,0 +1,80 @@
+id         = "centrale-lille-institut"
+name       = "Centrale Lille Institut"
+short_name = "Centrale Lille"
+aliases    = ["Institut Centrale Lille", "Centrale de Lille"]
+type       = "institute"
+country    = "fr"
+city       = "Villeneuve-d’Ascq"
+region     = "Hauts-de-France"
+website    = "https://centralelille.fr"
+source     = "https://centralelille.fr/centrale-lille/communiquer/"
+retrieved  = "2026-12-10"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true
+
+[[logos]]
+file    = "logo-white.png"
+variant = "white"
+
+[[components]]
+id      = "ecole-centrale-de-lille"
+name    = "École Centrale de Lille"
+type    = "school"
+aliases = ["ECLille", "École Centrale Lille"]
+
+[[components.logos]]
+file    = "ecole-centrale-de-lille/logo-color.png"
+variant = "color"
+default = true
+
+[[components.logos]]
+file    = "ecole-centrale-de-lille/logo-white.png"
+variant = "white"
+
+[[components]]
+id      = "enscl"
+name    = "École nationale supérieure de chimie de Lille"
+type    = "school"
+aliases = ["ENSCL", "Chimie Lille"]
+
+[[components.logos]]
+file    = "enscl/logo-color.png"
+variant = "color"
+default = true
+
+[[components.logos]]
+file    = "enscl/logo-white.png"
+variant = "white"
+
+[[components]]
+id      = "ig2i"
+name    = "Institut de génie informatique et industriel"
+type    = "school"
+aliases = ["IG2I"]
+
+[[components.logos]]
+file    = "ig2i/logo-color.png"
+variant = "color"
+default = true
+
+[[components.logos]]
+file    = "ig2i/logo-white.png"
+variant = "white"
+
+[[components]]
+id      = "iteem"
+name    = "ITEEM"
+type    = "school"
+aliases = ["Institut technologique européen d’entrepreneuriat et de management"]
+
+[[components.logos]]
+file    = "iteem/logo-color.png"
+variant = "color"
+default = true
+
+[[components.logos]]
+file    = "iteem/logo-white.png"
+variant = "white"
