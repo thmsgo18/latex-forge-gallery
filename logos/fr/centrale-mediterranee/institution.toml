@@ -1,0 +1,28 @@
+id         = "centrale-mediterranee"
+name       = "Centrale Méditerranée"
+short_name = "Centrale Med"
+aliases    = [
+  "Centrale Marseille",
+  "École centrale de Marseille",
+  "ECM",
+]
+type      = "school"
+country   = "fr"
+city      = "Marseille"
+region    = "Provence-Alpes-Côte d’Azur"
+website   = "https://www.centrale-mediterranee.fr"
+source    = "https://www.centrale-mediterranee.fr/fr/plateforme-de-marque-et-charte-graphique"
+retrieved = "2026-12-10"
+
+[[logos]]
+file    = "logo-color.pdf"
+variant = "color"
+default = true
+
+[[logos]]
+file    = "logo-black.pdf"
+variant = "black"
+
+[[logos]]
+file    = "logo-white.pdf"
+variant = "white"

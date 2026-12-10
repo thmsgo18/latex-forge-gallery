@@ -1,0 +1,16 @@
+id         = "universite-toulouse-capitole"
+name       = "Université Toulouse Capitole"
+short_name = "UT Capitole"
+aliases    = ["Toulouse 1", "Toulouse I", "UT1", "UT1 Capitole", "Université Toulouse 1 Capitole"]
+type       = "university"
+country    = "fr"
+city       = "Toulouse"
+region     = "Occitanie"
+website    = "https://www.ut-capitole.fr"
+source     = "https://www.ut-capitole.fr/accueil/universite/espace-media/logos/logo-long-de-luniversite-toulouse-capitole"
+retrieved  = "2026-12-10"
+
+[[logos]]
+file    = "logo-color.jpg"
+variant = "color"
+default = true

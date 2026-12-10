@@ -1,0 +1,16 @@
+id         = "institut-national-des-sciences-appliquees-de-toulouse"
+name       = "Institut national des sciences appliquées de Toulouse"
+short_name = "INSA Toulouse"
+aliases    = ["INSA de Toulouse", "INSA Tlse"]
+type       = "school"
+country    = "fr"
+city       = "Toulouse"
+region     = "Occitanie"
+website    = "https://www.insa-toulouse.fr"
+source     = "https://www.insa-toulouse.fr/presse/"
+retrieved  = "2026-12-10"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true

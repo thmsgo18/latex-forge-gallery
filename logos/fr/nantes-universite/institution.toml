@@ -1,0 +1,20 @@
+id = "nantes-universite"
+name = "Nantes Université"
+short_name = "NU"
+aliases = ["Université de Nantes", "Fac de Nantes", "Univ Nantes"]
+type = "university"
+country = "fr"
+city = "Nantes"
+region = "Pays de la Loire"
+website = "https://www.univ-nantes.fr"
+source = "https://www.univ-nantes.fr/universite/logos-et-charte-graphique-de-luniversite-de-nantes"
+retrieved = "2026-12-10"
+
+[[logos]]
+file = "logo-black.png"
+variant = "black"
+default = true
+
+[[logos]]
+file = "logo-white.png"
+variant = "white"

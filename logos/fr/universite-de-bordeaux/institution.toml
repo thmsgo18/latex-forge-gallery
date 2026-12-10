@@ -1,0 +1,20 @@
+id         = "universite-de-bordeaux"
+name       = "Université de Bordeaux"
+short_name = "UB"
+aliases    = ["Université Bordeaux", "UBx", "Bordeaux 1", "Bordeaux 2", "Bordeaux 4", "Université Bordeaux Segalen", "Université Montesquieu Bordeaux IV"]
+type       = "university"
+country    = "fr"
+city       = "Bordeaux"
+region     = "Nouvelle-Aquitaine"
+website    = "https://www.u-bordeaux.fr"
+source     = "https://www.u-bordeaux.fr/universite/nous-decouvrir/identite-visuelle"
+retrieved  = "2026-12-10"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true
+
+[[logos]]
+file    = "logo-black.png"
+variant = "black"

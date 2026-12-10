@@ -1,0 +1,97 @@
+id = "universite-de-lorraine"
+name = "Université de Lorraine"
+short_name = "UL"
+aliases = ["Univ Lorraine", "Université Nancy 1", "Université Nancy 2", "Université Paul Verlaine – Metz", "Université Henri Poincaré"]
+type = "university"
+country = "fr"
+city = "Nancy"
+region = "Grand Est"
+website = "https://www.univ-lorraine.fr"
+source = "https://a2f.univ-lorraine.fr/communication/"
+retrieved = "2026-12-10"
+
+[[logos]]
+file = "logo-color.pdf"
+variant = "color"
+default = true
+
+[[logos]]
+file = "logo-white.png"
+variant = "white"
+
+[[components]]
+id = "a2f"
+name = "Pôle scientifique Agronomie, Agroalimentaire, Forêt"
+type = "other"
+aliases = ["A2F"]
+
+[[components.logos]]
+file = "a2f/logo-color.pdf"
+variant = "color"
+default = true
+
+[[components]]
+id = "dynamic"
+name = "Dynamique des génomes et adaptation microbienne"
+type = "laboratory"
+aliases = ["DynAMic"]
+
+[[components.logos]]
+file = "dynamic/logo-color.pdf"
+variant = "color"
+default = true
+
+[[components]]
+id = "iam"
+name = "Interactions arbres / micro-organismes"
+type = "laboratory"
+aliases = ["IAM"]
+
+[[components.logos]]
+file = "iam/logo-color.pdf"
+variant = "color"
+default = true
+
+[[components]]
+id = "l2a"
+name = "Laboratoire Animal et Agroécosystèmes"
+type = "laboratory"
+aliases = ["L2A"]
+
+[[components.logos]]
+file = "l2a/logo-color.pdf"
+variant = "color"
+default = true
+
+[[components]]
+id = "lae"
+name = "Laboratoire Agronomie et Environnement"
+type = "laboratory"
+aliases = ["LAE"]
+
+[[components.logos]]
+file = "lae/logo-color.pdf"
+variant = "color"
+default = true
+
+[[components]]
+id = "libio"
+name = "Laboratoire d’ingénierie des biomolécules"
+type = "laboratory"
+aliases = ["LIBio"]
+
+[[components.logos]]
+file = "libio/logo-color.png"
+variant = "color"
+default = true
+
+[[components]]
+id = "silva"
+name = "UMR SILVA"
+type = "laboratory"
+aliases = ["SILVA"]
+
+[[components.logos]]
+file = "silva/logo-color.pdf"
+variant = "color"
+default = true

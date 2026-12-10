@@ -1,0 +1,24 @@
+id         = "ecole-centrale-de-lyon"
+name       = "École Centrale de Lyon"
+short_name = "Centrale Lyon"
+aliases    = ["Centrale de Lyon", "ECL"]
+type       = "school"
+country    = "fr"
+city       = "Écully"
+region     = "Auvergne-Rhône-Alpes"
+website    = "https://www.ec-lyon.fr"
+source     = "https://www.ec-lyon.fr/centrale-lyon/le-fil-dinformation/charte-graphique-et-marques-centrale-lyon"
+retrieved  = "2026-12-10"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true
+
+[[logos]]
+file    = "logo-black.png"
+variant = "black"
+
+[[logos]]
+file    = "logo-white.png"
+variant = "white"

@@ -1,0 +1,31 @@
+id         = "universite-de-montpellier-paul-valery"
+name       = "Université de Montpellier Paul-Valéry"
+short_name = "UMPV"
+aliases    = [
+  "Université Paul-Valéry Montpellier 3",
+  "Université Montpellier III",
+  "Montpellier 3",
+  "Paul Valéry",
+  "UPV",
+  "UPVM",
+]
+type      = "university"
+country   = "fr"
+city      = "Montpellier"
+region    = "Occitanie"
+website   = "https://www.umpv.fr"
+source    = "https://www.umpv.fr/fr/universite/organisation/directions-et-services/direction-de-la-communication-dircom/identite-0"
+retrieved = "2026-12-10"
+
+[[logos]]
+file    = "logo-color.png"
+variant = "color"
+default = true
+
+[[logos]]
+file    = "logo-black.pdf"
+variant = "black"
+
+[[logos]]
+file    = "logo-white.pdf"
+variant = "white"

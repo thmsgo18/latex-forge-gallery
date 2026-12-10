@@ -1,0 +1,24 @@
+id = "ecole-centrale-de-nantes"
+name = "École centrale de Nantes"
+short_name = "Centrale Nantes"
+aliases = ["ECN", "École centrale Nantes"]
+type = "school"
+country = "fr"
+city = "Nantes"
+region = "Pays de la Loire"
+website = "https://www.ec-nantes.fr"
+source = "https://www.ec-nantes.fr/presse/identite-de-marque/logo-et-ses-declinaisons"
+retrieved = "2026-12-10"
+
+[[logos]]
+file = "logo-color.pdf"
+variant = "color"
+default = true
+
+[[logos]]
+file = "logo-black.pdf"
+variant = "black"
+
+[[logos]]
+file = "logo-white.png"
+variant = "white"

@@ -78,6 +78,164 @@
       "components": []
     },
     {
+      "id": "centrale-lille-institut",
+      "name": "Centrale Lille Institut",
+      "short_name": "Centrale Lille",
+      "aliases": [
+        "Institut Centrale Lille",
+        "Centrale de Lille"
+      ],
+      "type": "institute",
+      "country": "fr",
+      "city": "Villeneuve-d’Ascq",
+      "region": "Hauts-de-France",
+      "website": "https://centralelille.fr",
+      "source": "https://centralelille.fr/centrale-lille/communiquer/",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/centrale-lille-institut/logo-color.png",
+          "sha256": "653a09846e3133d8da2d04ce9cfbd80f53c21c860b63c818c87ceba690fc17a1"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/centrale-lille-institut/logo-white.png",
+          "sha256": "06074748772f0fdc549c5709e3c13203b0ec8ca63d2b80cbf3afb23f579e0b71"
+        }
+      ],
+      "components": [
+        {
+          "id": "ecole-centrale-de-lille",
+          "name": "École Centrale de Lille",
+          "type": "school",
+          "aliases": [
+            "ECLille",
+            "École Centrale Lille"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/centrale-lille-institut/ecole-centrale-de-lille/logo-color.png",
+              "sha256": "d5ec460d3d148da626d09b5e4a4ad4fe9b729966b2bfe1c6bb795a5ba636327a"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/centrale-lille-institut/ecole-centrale-de-lille/logo-white.png",
+              "sha256": "c3d9fe8069e88cc9ee4d120a5a27f13f71444802bfcf1ab2bb515328b9e2d820"
+            }
+          ]
+        },
+        {
+          "id": "enscl",
+          "name": "École nationale supérieure de chimie de Lille",
+          "type": "school",
+          "aliases": [
+            "ENSCL",
+            "Chimie Lille"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/centrale-lille-institut/enscl/logo-color.png",
+              "sha256": "cf7cc50a0eb41318e19d5ea66e3269500b96946d0d6cd96e83a6217e21bfc459"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/centrale-lille-institut/enscl/logo-white.png",
+              "sha256": "1e5cc559661bb6b86d5c6a01a3528a783409ef3ba4cd86ea64ffcb55cc93b7ff"
+            }
+          ]
+        },
+        {
+          "id": "ig2i",
+          "name": "Institut de génie informatique et industriel",
+          "type": "school",
+          "aliases": [
+            "IG2I"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/centrale-lille-institut/ig2i/logo-color.png",
+              "sha256": "b56a995058f0016ff9a5c75d14a655fdfe260c3a58ef99c4cdd92eab86040cf8"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/centrale-lille-institut/ig2i/logo-white.png",
+              "sha256": "6c68a69f6b64872f8e59533689b8e52f191bb81c8bcbd56fb85ce7d35b1a9696"
+            }
+          ]
+        },
+        {
+          "id": "iteem",
+          "name": "ITEEM",
+          "type": "school",
+          "aliases": [
+            "Institut technologique européen d’entrepreneuriat et de management"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/centrale-lille-institut/iteem/logo-color.png",
+              "sha256": "fa7a0d937d5efdeb8094e754790bcb55ad86a4ee7d5c91123d5f578a2c292745"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/centrale-lille-institut/iteem/logo-white.png",
+              "sha256": "2678dd9e97ceba094031f6085e732c144b3ebf911a05f4d7e9a3d992d00bf46b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "centrale-mediterranee",
+      "name": "Centrale Méditerranée",
+      "short_name": "Centrale Med",
+      "aliases": [
+        "Centrale Marseille",
+        "École centrale de Marseille",
+        "ECM"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Marseille",
+      "region": "Provence-Alpes-Côte d’Azur",
+      "website": "https://www.centrale-mediterranee.fr",
+      "source": "https://www.centrale-mediterranee.fr/fr/plateforme-de-marque-et-charte-graphique",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/centrale-mediterranee/logo-color.pdf",
+          "sha256": "4edc86bba9d33d4a4726e3f34bc0164ae2d4d69f0f049f3abcd45b7dc25cf898"
+        },
+        {
+          "variant": "black",
+          "default": false,
+          "path": "logos/fr/centrale-mediterranee/logo-black.pdf",
+          "sha256": "e0ae75e5e0ef83d896327613061264c14db08c380ed81636caffa88292caf3f5"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/centrale-mediterranee/logo-white.pdf",
+          "sha256": "b2bb2d2f80bee281805e7f96a7a32e13928c50065c65c0b13dc6a91c560e487f"
+        }
+      ],
+      "components": []
+    },
+    {
       "id": "cnsmdp",
       "name": "Conservatoire national supérieur de musique et de danse de Paris",
       "short_name": "CNSMDP",
@@ -270,6 +428,78 @@
           "default": true,
           "path": "logos/fr/eavt/logo-color.jpg",
           "sha256": "6c1cbb61e8a067c1710e68448dd24695fecc48541e790bbf87c3b0340cc5e12c"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "ecole-centrale-de-lyon",
+      "name": "École Centrale de Lyon",
+      "short_name": "Centrale Lyon",
+      "aliases": [
+        "Centrale de Lyon",
+        "ECL"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Écully",
+      "region": "Auvergne-Rhône-Alpes",
+      "website": "https://www.ec-lyon.fr",
+      "source": "https://www.ec-lyon.fr/centrale-lyon/le-fil-dinformation/charte-graphique-et-marques-centrale-lyon",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/ecole-centrale-de-lyon/logo-color.png",
+          "sha256": "ef20fd6919e539092156056b147a5de273faa0e92e1ae2f3946ebd79416763ae"
+        },
+        {
+          "variant": "black",
+          "default": false,
+          "path": "logos/fr/ecole-centrale-de-lyon/logo-black.png",
+          "sha256": "8ce527817364be114b324357e92f65d9aa24268a4563890ad4f5855824bd5443"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/ecole-centrale-de-lyon/logo-white.png",
+          "sha256": "5a7c02719e6a983e9b6194c8757050685edcc7051052f6a51fba2f09a3f2aacf"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "ecole-centrale-de-nantes",
+      "name": "École centrale de Nantes",
+      "short_name": "Centrale Nantes",
+      "aliases": [
+        "ECN",
+        "École centrale Nantes"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Nantes",
+      "region": "Pays de la Loire",
+      "website": "https://www.ec-nantes.fr",
+      "source": "https://www.ec-nantes.fr/presse/identite-de-marque/logo-et-ses-declinaisons",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/ecole-centrale-de-nantes/logo-color.pdf",
+          "sha256": "f6e726c8cf3b8d1d7d0a5fa9fb712b6c1a05684a6284551f5804557f5626a84b"
+        },
+        {
+          "variant": "black",
+          "default": false,
+          "path": "logos/fr/ecole-centrale-de-nantes/logo-black.pdf",
+          "sha256": "a2d2b9a57ca4d0d96db82cf254ade851ca6606303ca67873df09912afdb616e5"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/ecole-centrale-de-nantes/logo-white.png",
+          "sha256": "596e9d12330b24b0c871fe5e3d1e0c9d340b2d5f4cb31fc216fc7e843b04cf05"
         }
       ],
       "components": []
@@ -665,6 +895,266 @@
       "components": []
     },
     {
+      "id": "institut-national-des-sciences-appliquees-de-toulouse",
+      "name": "Institut national des sciences appliquées de Toulouse",
+      "short_name": "INSA Toulouse",
+      "aliases": [
+        "INSA de Toulouse",
+        "INSA Tlse"
+      ],
+      "type": "school",
+      "country": "fr",
+      "city": "Toulouse",
+      "region": "Occitanie",
+      "website": "https://www.insa-toulouse.fr",
+      "source": "https://www.insa-toulouse.fr/presse/",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/institut-national-des-sciences-appliquees-de-toulouse/logo-color.png",
+          "sha256": "33f09f247d26fd0a7363d8b19d115073bfe9b5f0fc1b541688d034c258ddb1c2"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "institut-polytechnique-de-bordeaux",
+      "name": "Institut polytechnique de Bordeaux",
+      "short_name": "Bordeaux INP",
+      "aliases": [
+        "INP Bordeaux",
+        "IPB"
+      ],
+      "type": "institute",
+      "country": "fr",
+      "city": "Talence",
+      "region": "Nouvelle-Aquitaine",
+      "website": "https://www.bordeaux-inp.fr",
+      "source": "https://www.bordeaux-inp.fr/fr/outils-de-communication",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/institut-polytechnique-de-bordeaux/logo-color.pdf",
+          "sha256": "380a87cdd083b792cd87ace90428e68665f2768b6dd3ec5a040170926f88e415"
+        },
+        {
+          "variant": "black",
+          "default": false,
+          "path": "logos/fr/institut-polytechnique-de-bordeaux/logo-black.pdf",
+          "sha256": "72e8be98db55d2f344bcf29352fb9cffda17a931d17fed4bbedd3d0cf5b80740"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/institut-polytechnique-de-bordeaux/logo-white.pdf",
+          "sha256": "df76fd2506de24b97a289d3305aa3fff50407d814722afc1a280f8d39e9d5dd0"
+        }
+      ],
+      "components": [
+        {
+          "id": "ecole-nationale-superieure-de-cognitique",
+          "name": "École nationale supérieure de cognitique",
+          "type": "school",
+          "aliases": [
+            "ENSC"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/institut-polytechnique-de-bordeaux/ecole-nationale-superieure-de-cognitique/logo-color.pdf",
+              "sha256": "cb1820f114f8274d58a54e798b132c05f096756b0cec1be71ae2e04a2bde598f"
+            },
+            {
+              "variant": "black",
+              "default": false,
+              "path": "logos/fr/institut-polytechnique-de-bordeaux/ecole-nationale-superieure-de-cognitique/logo-black.pdf",
+              "sha256": "afc85bcac9f7d9e8709e3caa0983ba09979833126a7cc9a5a1f56c0fa262d541"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/institut-polytechnique-de-bordeaux/ecole-nationale-superieure-de-cognitique/logo-white.pdf",
+              "sha256": "d119bac1f0899da1f9ea95a151a9e6191d9b76f8de930de22f8b4b102905b45b"
+            }
+          ]
+        },
+        {
+          "id": "ecole-nationale-superieure-de-materiaux-d-agroalimentaire-et-de-chimie",
+          "name": "École nationale supérieure de matériaux, d’agroalimentaire et de chimie",
+          "type": "school",
+          "aliases": [
+            "ENSMAC",
+            "ENSCBP"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/institut-polytechnique-de-bordeaux/ecole-nationale-superieure-de-materiaux-d-agroalimentaire-et-de-chimie/logo-color.pdf",
+              "sha256": "a1f4ebbb7a9f56c9dd0206594e199df89b3016f13d8b91006218bf220b97a086"
+            },
+            {
+              "variant": "black",
+              "default": false,
+              "path": "logos/fr/institut-polytechnique-de-bordeaux/ecole-nationale-superieure-de-materiaux-d-agroalimentaire-et-de-chimie/logo-black.pdf",
+              "sha256": "9bb8cc4b1ff01736c625198d49e90e39edec01ff1945b922ba921fdfb0e4afca"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/institut-polytechnique-de-bordeaux/ecole-nationale-superieure-de-materiaux-d-agroalimentaire-et-de-chimie/logo-white.pdf",
+              "sha256": "8f19adeb2cfe631c937dc73c54f3781b3ef81217724ce59757355f287aeae4f8"
+            }
+          ]
+        },
+        {
+          "id": "ecole-nationale-superieure-en-environnement-georessources-et-ingenierie-du-developpement-durable",
+          "name": "École nationale supérieure en environnement, géoressources et ingénierie du développement durable",
+          "type": "school",
+          "aliases": [
+            "ENSEGID"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/institut-polytechnique-de-bordeaux/ecole-nationale-superieure-en-environnement-georessources-et-ingenierie-du-developpement-durable/logo-color.pdf",
+              "sha256": "35c1c1d4ca996aeada6591291256b370ab57914b215d00c07a82709224ad7f60"
+            },
+            {
+              "variant": "black",
+              "default": false,
+              "path": "logos/fr/institut-polytechnique-de-bordeaux/ecole-nationale-superieure-en-environnement-georessources-et-ingenierie-du-developpement-durable/logo-black.pdf",
+              "sha256": "54739deb0efe4fb615a590988829186aed3a9260d31b06f8d8571e68f1adecb3"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/institut-polytechnique-de-bordeaux/ecole-nationale-superieure-en-environnement-georessources-et-ingenierie-du-developpement-durable/logo-white.pdf",
+              "sha256": "ea35c325c35cbaceb2c098c5358eeff8f2a10ad78e20eddaba95e1daa2e69e62"
+            }
+          ]
+        },
+        {
+          "id": "enseirb-matmeca",
+          "name": "École nationale supérieure d’électronique, informatique, télécommunications, mathématique et mécanique de Bordeaux",
+          "type": "school",
+          "aliases": [
+            "ENSEIRB-MATMECA",
+            "ENSEIRB",
+            "MATMECA"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/institut-polytechnique-de-bordeaux/enseirb-matmeca/logo-color.pdf",
+              "sha256": "637ab513858a755785464287f3473b9c4f0c29241554bd9790bf4fbd629b410c"
+            },
+            {
+              "variant": "black",
+              "default": false,
+              "path": "logos/fr/institut-polytechnique-de-bordeaux/enseirb-matmeca/logo-black.pdf",
+              "sha256": "cc3cb0f9528ee9500dee26f29b412d1408afd24d9c075f264125b09448dda90d"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/institut-polytechnique-de-bordeaux/enseirb-matmeca/logo-white.pdf",
+              "sha256": "3c23c809887aa6c67d6e4ce51de15676a7d4eb21ce8cfeea6bf4280f95e6dda0"
+            }
+          ]
+        },
+        {
+          "id": "ecole-nationale-superieure-pour-la-performance-industrielle-et-la-maintenance-aeronautique",
+          "name": "École nationale supérieure pour la performance industrielle et la maintenance aéronautique",
+          "type": "school",
+          "aliases": [
+            "ENSPIMA"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/institut-polytechnique-de-bordeaux/ecole-nationale-superieure-pour-la-performance-industrielle-et-la-maintenance-aeronautique/logo-color.pdf",
+              "sha256": "e77af80bd16ab5d0e77b515349051d6b0343034ca2cdb1b5db33b15a533298c5"
+            },
+            {
+              "variant": "black",
+              "default": false,
+              "path": "logos/fr/institut-polytechnique-de-bordeaux/ecole-nationale-superieure-pour-la-performance-industrielle-et-la-maintenance-aeronautique/logo-black.pdf",
+              "sha256": "b71602dfbd5a2936baa102b9369131bf0619edeb1fca602bbde8c810a080b134"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/institut-polytechnique-de-bordeaux/ecole-nationale-superieure-pour-la-performance-industrielle-et-la-maintenance-aeronautique/logo-white.pdf",
+              "sha256": "c8106123910bbeb20d62b85e1720dc9539883cfff0caa721bb407c7fb9b27677"
+            }
+          ]
+        },
+        {
+          "id": "ecole-nationale-superieure-de-technologie-des-biomolecules-de-bordeaux",
+          "name": "École nationale supérieure des technologies des biomolécules de Bordeaux",
+          "type": "school",
+          "aliases": [
+            "ENSTBB"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/institut-polytechnique-de-bordeaux/ecole-nationale-superieure-de-technologie-des-biomolecules-de-bordeaux/logo-color.pdf",
+              "sha256": "fe20122e8edee09d529bfb30a5d00bbbb5e372a64b67f1e82559e32b2d7095cd"
+            },
+            {
+              "variant": "black",
+              "default": false,
+              "path": "logos/fr/institut-polytechnique-de-bordeaux/ecole-nationale-superieure-de-technologie-des-biomolecules-de-bordeaux/logo-black.pdf",
+              "sha256": "b4ea9375e5ae94786f91f4d73ed12886580843bebae90eb613589e858e555137"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/institut-polytechnique-de-bordeaux/ecole-nationale-superieure-de-technologie-des-biomolecules-de-bordeaux/logo-white.pdf",
+              "sha256": "c0bb48e9c1c94a5fa71795b2a5426bb703ee42e6759e4239dd588b10e7701bcb"
+            }
+          ]
+        },
+        {
+          "id": "la-prepa-des-inp",
+          "name": "La Prépa des INP",
+          "type": "other",
+          "aliases": [
+            "Cycle préparatoire de Bordeaux"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/institut-polytechnique-de-bordeaux/la-prepa-des-inp/logo-color.pdf",
+              "sha256": "c9e0d39a10587a82f106a014b532687cd67d1120fcfb51f8f7f9024ad34e3532"
+            },
+            {
+              "variant": "black",
+              "default": false,
+              "path": "logos/fr/institut-polytechnique-de-bordeaux/la-prepa-des-inp/logo-black.pdf",
+              "sha256": "2a595a5c2b7b444b28651ced73b553ad1b4caa7894b44e22770133144bcce11e"
+            },
+            {
+              "variant": "white",
+              "default": false,
+              "path": "logos/fr/institut-polytechnique-de-bordeaux/la-prepa-des-inp/logo-white.pdf",
+              "sha256": "3ec817f2205e9c8229ac1a3b55009186f148aee3cbd49177f3d9ed3c7ede3085"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "isae-supmeca",
       "name": "ISAE-Supméca",
       "short_name": "",
@@ -748,6 +1238,37 @@
           "default": true,
           "path": "logos/fr/museum-national-d-histoire-naturelle/logo-black.pdf",
           "sha256": "7f3910ac3715a858f73ebf3abb30563ba20f2887e2f5631a18492572bf7ef11b"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "nantes-universite",
+      "name": "Nantes Université",
+      "short_name": "NU",
+      "aliases": [
+        "Université de Nantes",
+        "Fac de Nantes",
+        "Univ Nantes"
+      ],
+      "type": "university",
+      "country": "fr",
+      "city": "Nantes",
+      "region": "Pays de la Loire",
+      "website": "https://www.univ-nantes.fr",
+      "source": "https://www.univ-nantes.fr/universite/logos-et-charte-graphique-de-luniversite-de-nantes",
+      "logos": [
+        {
+          "variant": "black",
+          "default": true,
+          "path": "logos/fr/nantes-universite/logo-black.png",
+          "sha256": "eda42d12a42e3d878787b8e7f38002a0e984b35e25ff0aee7d6d6426a8f7cf37"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/nantes-universite/logo-white.png",
+          "sha256": "ff023ac130f4c6864e6ddd8ab6f42828c8b9528933542ce239f5d84509ea9d6a"
         }
       ],
       "components": []
@@ -922,6 +1443,227 @@
           "logos": []
         }
       ]
+    },
+    {
+      "id": "universite-de-bordeaux",
+      "name": "Université de Bordeaux",
+      "short_name": "UB",
+      "aliases": [
+        "Université Bordeaux",
+        "UBx",
+        "Bordeaux 1",
+        "Bordeaux 2",
+        "Bordeaux 4",
+        "Université Bordeaux Segalen",
+        "Université Montesquieu Bordeaux IV"
+      ],
+      "type": "university",
+      "country": "fr",
+      "city": "Bordeaux",
+      "region": "Nouvelle-Aquitaine",
+      "website": "https://www.u-bordeaux.fr",
+      "source": "https://www.u-bordeaux.fr/universite/nous-decouvrir/identite-visuelle",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/universite-de-bordeaux/logo-color.png",
+          "sha256": "20094d10e354351d52f01dea3cc6ab01f7ca2c646a05b5da08e2192c231f42ee"
+        },
+        {
+          "variant": "black",
+          "default": false,
+          "path": "logos/fr/universite-de-bordeaux/logo-black.png",
+          "sha256": "5a7f599ba07a8a2fe5224785f5faef1fc1b33370e0a2ddcfd866f015e29c2f08"
+        }
+      ],
+      "components": []
+    },
+    {
+      "id": "universite-de-lorraine",
+      "name": "Université de Lorraine",
+      "short_name": "UL",
+      "aliases": [
+        "Univ Lorraine",
+        "Université Nancy 1",
+        "Université Nancy 2",
+        "Université Paul Verlaine – Metz",
+        "Université Henri Poincaré"
+      ],
+      "type": "university",
+      "country": "fr",
+      "city": "Nancy",
+      "region": "Grand Est",
+      "website": "https://www.univ-lorraine.fr",
+      "source": "https://a2f.univ-lorraine.fr/communication/",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/universite-de-lorraine/logo-color.pdf",
+          "sha256": "f8e2d4ea64199c2392ba0481155c83a385c97ca75b450edc10ad0430ecbdd30d"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/universite-de-lorraine/logo-white.png",
+          "sha256": "95b0fc116d2709f8db120e6fe59a10ebc122737efbb86081b6bea33e5350994d"
+        }
+      ],
+      "components": [
+        {
+          "id": "a2f",
+          "name": "Pôle scientifique Agronomie, Agroalimentaire, Forêt",
+          "type": "other",
+          "aliases": [
+            "A2F"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/universite-de-lorraine/a2f/logo-color.pdf",
+              "sha256": "362ff561a2526b6f0ae35a7349e109e427ca4acbb44dac6ecc9ad5b9fb35fb26"
+            }
+          ]
+        },
+        {
+          "id": "dynamic",
+          "name": "Dynamique des génomes et adaptation microbienne",
+          "type": "laboratory",
+          "aliases": [
+            "DynAMic"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/universite-de-lorraine/dynamic/logo-color.pdf",
+              "sha256": "83a91cfabc100b557f9c840e1f3ab1f87853b12b7ad05606e056af0e1ee83b94"
+            }
+          ]
+        },
+        {
+          "id": "iam",
+          "name": "Interactions arbres / micro-organismes",
+          "type": "laboratory",
+          "aliases": [
+            "IAM"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/universite-de-lorraine/iam/logo-color.pdf",
+              "sha256": "9bd017a2c993a6f57a7c7a8461903c3f9486fd5ad2141b5a269fc658cf36be9d"
+            }
+          ]
+        },
+        {
+          "id": "l2a",
+          "name": "Laboratoire Animal et Agroécosystèmes",
+          "type": "laboratory",
+          "aliases": [
+            "L2A"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/universite-de-lorraine/l2a/logo-color.pdf",
+              "sha256": "63e9e3e50d955f229616787f05b3e8b062932e37f114e1d5bcd9641e8d06001b"
+            }
+          ]
+        },
+        {
+          "id": "lae",
+          "name": "Laboratoire Agronomie et Environnement",
+          "type": "laboratory",
+          "aliases": [
+            "LAE"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/universite-de-lorraine/lae/logo-color.pdf",
+              "sha256": "32bb1a7c4f03c6053f57d49bab5eec7a7fe1db25fc5229be2adfc4efa1d53b3b"
+            }
+          ]
+        },
+        {
+          "id": "libio",
+          "name": "Laboratoire d’ingénierie des biomolécules",
+          "type": "laboratory",
+          "aliases": [
+            "LIBio"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/universite-de-lorraine/libio/logo-color.png",
+              "sha256": "aecd9ffcab3d53f2c06f60f7587a08e6cc4794523445e70f75437667b8b39b2e"
+            }
+          ]
+        },
+        {
+          "id": "silva",
+          "name": "UMR SILVA",
+          "type": "laboratory",
+          "aliases": [
+            "SILVA"
+          ],
+          "logos": [
+            {
+              "variant": "color",
+              "default": true,
+              "path": "logos/fr/universite-de-lorraine/silva/logo-color.pdf",
+              "sha256": "85757d4c104fbc8a0942d4112f50a32612763dc14e7d7efa219009b269ddab6a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "universite-de-montpellier-paul-valery",
+      "name": "Université de Montpellier Paul-Valéry",
+      "short_name": "UMPV",
+      "aliases": [
+        "Université Paul-Valéry Montpellier 3",
+        "Université Montpellier III",
+        "Montpellier 3",
+        "Paul Valéry",
+        "UPV",
+        "UPVM"
+      ],
+      "type": "university",
+      "country": "fr",
+      "city": "Montpellier",
+      "region": "Occitanie",
+      "website": "https://www.umpv.fr",
+      "source": "https://www.umpv.fr/fr/universite/organisation/directions-et-services/direction-de-la-communication-dircom/identite-0",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/universite-de-montpellier-paul-valery/logo-color.png",
+          "sha256": "95e941daf2aafd6efda46511509de7bf35515d67c748ac6fbbc78181161ad24e"
+        },
+        {
+          "variant": "black",
+          "default": false,
+          "path": "logos/fr/universite-de-montpellier-paul-valery/logo-black.pdf",
+          "sha256": "f7f583f491263830554d4df1b746b30fe43382c5c9fced77b3a6e9f33b61bf4a"
+        },
+        {
+          "variant": "white",
+          "default": false,
+          "path": "logos/fr/universite-de-montpellier-paul-valery/logo-white.pdf",
+          "sha256": "f21bc0753fbd0aa18390454f5f345467ea3a8a8dde73ae7c10d2d67f3c333d90"
+        }
+      ],
+      "components": []
     },
     {
       "id": "universite-paris-1-pantheon-sorbonne",
@@ -1321,6 +2063,33 @@
           "logos": []
         }
       ]
+    },
+    {
+      "id": "universite-toulouse-capitole",
+      "name": "Université Toulouse Capitole",
+      "short_name": "UT Capitole",
+      "aliases": [
+        "Toulouse 1",
+        "Toulouse I",
+        "UT1",
+        "UT1 Capitole",
+        "Université Toulouse 1 Capitole"
+      ],
+      "type": "university",
+      "country": "fr",
+      "city": "Toulouse",
+      "region": "Occitanie",
+      "website": "https://www.ut-capitole.fr",
+      "source": "https://www.ut-capitole.fr/accueil/universite/espace-media/logos/logo-long-de-luniversite-toulouse-capitole",
+      "logos": [
+        {
+          "variant": "color",
+          "default": true,
+          "path": "logos/fr/universite-toulouse-capitole/logo-color.jpg",
+          "sha256": "0ee5ed0fab70964a8e17026a79711573505c53df01e46d01f3928fdbe1743e86"
+        }
+      ],
+      "components": []
     },
     {
       "id": "uvsq",
